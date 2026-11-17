@@ -88,16 +88,14 @@ I like your use of Johanna Drucker to frame data as constructed and boyd and Cra
 
 ## Priorities for Milestone 3
 
-- Clarify the distinction among the nflverse sampling frame, the 60-player sample, and the coded scouting-report dataset.
-- Document the report-search protocol so `report_found` can be interpreted and reproduced.
-- Treat the uneven availability of reports as a finding and a limitation of language comparisons.
-- Revise or rename `overall_tone` so that its definition matches how values are assigned.
-- Consider separating broad athleticism and intellect/leadership concepts into more precise categories, or provide stronger justification and examples for the current groupings.
-- Include concrete examples of straightforward and ambiguous coding decisions in the final essay.
-- Audit nflverse's provenance, transformations, coverage, missingness, field definitions, version, and license.
-- Explain how using nflverse as the sampling frame shaped the custom dataset from the beginning.
-- Make the repository documentation and reproduction sequence easier to locate and follow.
-- Add full scholarly citations and connect them directly to the project's categories and methodological choices.
-- Develop the reflection by explaining the project's pivot and how coding and preliminary analysis changed your research design.
+You have a strong foundation for the final project. I would focus on refining your interpretations and using the initial findings to guide the next stage of collection and analysis:
 
-Overall, this is a thoughtful and technically substantial project. The strongest next step is not to collect much more data, but to tighten the meanings of the categories you have already created and use the uneven documentation of quarterbacks as part of the project's argument.
+- Clarify the relationship among the nflverse sampling frame, your selected players, and the reports you coded. Document how you searched for reports.
+- Refine the athleticism and intellect/leadership categories, and revise or rename `overall_tone` so its definition matches your coding practice. Include examples of straightforward and ambiguous decisions.
+- Plan additional collection around gaps or useful comparisons across draft rounds, eras, or scouting sources. Document any expanded sampling rules and preserve the original “not found” records.
+- Develop uneven report availability as a finding while explaining how it limits comparisons of scouting language.
+- Deepen the nflverse audit by examining its provenance, coverage, field definitions, transformations, and missingness. Explain how it shaped who could enter your sample.
+- Reconcile missing files and documentation paths, and provide a clear sequence for running the code, including dependencies and whether scripts overwrite hand-coded data.
+- Add full scholarly citations and explain how the readings, coding process, and preliminary findings changed your research choices.
+
+I’m excited to see where you take this! Your careful sampling and computational work already give you a strong basis for analysis, and the uneven availability of reports opens up an especially interesting question about whose potential gets documented. Bringing that finding together with your interpretation of scouting language could make for a compelling final project.

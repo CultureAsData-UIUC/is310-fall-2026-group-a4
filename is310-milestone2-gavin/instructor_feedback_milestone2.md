@@ -2,7 +2,7 @@
 
 Overall, you have a very comprehensive and technically sophisticated submission, and I especially appreciated that the project does not treat EA ratings and Premier League statistics as if they measured the same thing. The distinction among ratings, outcomes, opportunities, fantasy categories, and team-level measures is one of the strongest parts of the submission.
 
-At the same time, the technical completeness of the package makes it important to separate what has been computationally assembled from what you have personally researched, checked, and interpreted. Your AI disclosure says that AI wrote the code, created and structured the dataset, and drafted all 60 player comparisons, while you reviewed the comparison notes. That is transparent, which I appreciate, but review alone does not yet demonstrate the full process of making and auditing the data. The strongest next step is not to add hundreds more records, but to verify the unresolved source and identity questions, document your own analytical decisions, and develop a reflection that makes your role in the project visible.
+At the same time, the technical completeness of the package makes it important to separate what has been computationally assembled from what you have personally researched, checked, and interpreted. Your AI disclosure says that AI wrote the code, created and structured the dataset, and drafted all 60 player comparisons, while you reviewed the comparison notes. That is transparent, which I appreciate, but review alone does not yet demonstrate the full process of making and auditing the data. As you plan further collection, verify the unresolved source and identity questions, document your analytical decisions, and apply that review process to the additional records. Develop a reflection that makes your role in both the initial and expanded dataset visible.
 
 ## Initial Custom Dataset
 
@@ -41,8 +41,6 @@ The project already contains the basis of a strong audit, but I would make the a
 - What does each dataset make measurable, and which football concepts remain unavailable?
 - What happens when records from different seasons, providers, identifiers, and representational systems are joined?
 
-This would be more productive than expanding the sample before resolving the current rating-date and identity questions. The audit should result in computational evidence, such as a Jupyter notebook that contains a missingness overview, identity-review table, source-field comparison, or documented verification results, rather than only a description of the sources.
-
 ## Computation and Reproducibility
 
 The computational package is exceptionally thorough. I ran the normal validator, all seven workflow tests, and the exploratory analysis successfully. The tests check source-backed calculations, sampling behavior, duplicate identities, tampering, output overwriting, and statistical edge cases. The package also preserves hashes and refuses to overwrite an existing build directory.
@@ -60,7 +58,7 @@ I would also distinguish clearly between code used to generate initial AI-assist
 
 ## AI Use and Reflection
 
-I appreciate the direct AI disclosure, but it currently describes the tool's work more than your own. The assignment asks you to experience and explain the friction of making data: deciding categories, checking sources, rejecting bad matches, revising interpretations, and confronting uncertainty. Your final reflection should document that process in your own terms.
+I appreciate the direct AI disclosure, but it currently describes the tool's work more than your own. The assignment asks you to experience and explain the friction of making data: deciding categories, checking sources, rejecting bad matches, revising interpretations, and confronting uncertainty. Your final reflection should document that process in your final data essay.
 
 For example, you might explain:
 
@@ -72,7 +70,7 @@ For example, you might explain:
 - Which parts of the automated workflow you understand well enough to defend or modify
 - How the project changed your understanding of EA ratings, football statistics, or data provenance
 
-The current README includes useful personal interpretations of Muniz and Murillo. I would build from those examples. They show your ability to resist a dramatic numerical comparison and ask what the available evidence can actually support. More of that first-person analytical reasoning would make the submission much stronger.
+The current README includes useful personal interpretations of Muniz and Murillo. I would build from those examples. They show your ability to go beyond a simple numerical comparison and ask what the available evidence can actually support. 
 
 ## Scholarship
 
@@ -91,9 +89,11 @@ You should try to integrated and connect each source to a specific project choic
 
 ## Priorities for Milestone 3
 
+You have a strong research question and a thoughtful computational foundation. For the final project, I would focus on the following next steps:
+
 - Verify the proposed player identities, beginning with the 13 alias matches, and preserve evidence of that review.
 - Resolve the FC26 rating-date question where possible or narrow the claims to reflect the remaining uncertainty.
-- Treat the existing 60-player source and identity investigation as the core audit before expanding to hundreds of records.
+- Use the initial source and identity investigation to establish consistent verification rules, then apply them to a purposeful expansion.
 - Produce concrete audit evidence, such as source comparisons, missingness results, match-review outcomes, or field-level provenance findings.
 - Document how you reviewed the AI-drafted interpretations, including examples of revisions, disagreements, or rejected suggestions.
 - Clarify the rules separating `broadly_consistent`, `apparent_tension`, `mixed_evidence`, and `insufficient_evidence`.
@@ -102,4 +102,4 @@ You should try to integrated and connect each source to a specific project choic
 - Add and explain at least 2-3 published scholarly sources.
 - Develop a substantive personal reflection on your decisions, verification work, AI use, unresolved questions, and what changed during the project.
 
-Overall, this is a technically impressive and well documented foundation. The main remaining work is primarily interpretative rather than expansion: verify the joins and historical scope, demonstrate your own interpretive revisions, bring in scholarship, and explain what you learned through the process. I would prioritize those tasks over increasing the size of the dataset.
+Overall, this is a technically impressive and well documented foundation. The main remaining work is primarily interpretative rather than expansion: verify the joins and historical scope, demonstrate your own interpretive revisions, bring in scholarship, and explain what you learned through the process. I would first prioritize those tasks over increasing the size of the dataset, though would be curious to see what you learn if you do end up expanding to more rows.

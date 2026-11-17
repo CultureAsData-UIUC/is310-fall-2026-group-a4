@@ -2,8 +2,6 @@
 
 I really like the central tension of this project: you place Stockfish's computational account of a chess game beside your own account of what happened and ask what disappears when play is reduced to engine evaluations. This is a strong culture-as-data question, and the distinction between what scales computationally and what requires a player's interpretation gives the project a clear argument rather than simply using chess as convenient numerical data.
 
-You have also made a substantial technical start, though it is clear that you are still collecting your custom data. So the central next step is to document a feasible annotation plan and decide how many carefully interpreted games are needed to support the project's central comparison.
-
 ## Initial Custom Dataset
 
 The one-row-per-game structure makes sense, and the documentation clearly distinguishes engine-generated fields from interpretive fields. I especially like the fields that record whether an annotation is `recalled` or `reconstructed`, whether you agree with the engine, what you see as the critical moment, whether you understood the position, and how confident you are in that judgment. These fields preserve uncertainty and make visible that your later interpretation of an old game is not the same as remembering what you experienced while playing it.
@@ -81,15 +79,14 @@ Rather than adding citations as a separate list, connect and integrate each sour
 
 ## Priorities for Milestone 3
 
-- Document a feasible annotation plan and define a sufficiently rich final subset; additional annotations should serve the comparison rather than be added only to reach a row count.
-- Preserve free-text interpretations while creating consistent categorical fields for comparison.
-- Reconcile the documented allowed values with the values actually used in the CSV.
-- Clarify what comparisons the 2018, 2023, and 2026 groups can support given differences in memory and time control.
-- Preserve the sampling and exclusion process in a structured file or manifest.
-- Document the exact Stockfish and Python dependencies, engine settings, thresholds, inputs, and execution sequence.
-- Narrow the Lichess audit to a manageable and documented sample while investigating provenance, structure, coverage, missingness, licensing, and player privacy.
-- Treat inferred causes such as `rushed` as computational proxies rather than replacements for first-person accounts.
-- Add and explain at least 2-3 relevant published scholarly sources.
-- Develop the strongest reflections through concrete examples of agreement, disagreement, uncertainty, and opponent influence.
+You have a strong research question and a thoughtful computational foundation. For the final project, I would focus on developing the personal annotations and using that process to refine the comparison with Stockfish:
 
-Overall, this is a thoughtful project with a clear argument and an unusually productive reflection on what computational data can and cannot represent. The engine side currently has 50 records and the interpretive side has a documented 7-record start. The strongest next step is to develop that second layer at a feasible pace, apply its categories consistently, and explain why the final annotated subset is sufficient for the comparison you make.
+- Use the seven annotated games to refine your categories, then make a feasible plan for annotating the remaining games in the 50-game dataset. Record review status, exclusions, and unresolved cases.
+- Preserve your free-text interpretations alongside consistent categorical fields, and reconcile the documented categories with the values used in the CSV.
+- Clarify which comparisons the different years and time controls support. If additional games would help distinguish those factors, explain how you will select and annotate them.
+- Preserve the sampling and exclusion process in a structured file, and document the dependencies, engine settings, thresholds, and steps needed to reproduce the computational work.
+- Narrow the Lichess audit to a manageable, documented sample. Examine its provenance, coverage, missingness, and reuse conditions alongside what its records can reveal about player experience.
+- Keep computational proxies such as `rushed` distinct from your own explanations, and develop examples of agreement, disagreement, uncertainty, and moments when your opponent’s play shaped the outcome.
+- Integrate two or three published scholarly sources into your discussion of interpretation, memory, expertise, or quantification.
+
+I’m excited to see this develop! Your distinction between what the engine identifies and what you experienced is already compelling. Expanding the annotations will give you more opportunities to explore those tensions and show why your perspective as a player matters to understanding the data.
