@@ -1,0 +1,11 @@
+table,round_group,report_found,players,median_games,median_w_av,value,coded_field
+by_report_found,R1,yes,20,82.5,52.0,,
+by_report_found,R2-3,no,4,24.5,7.0,,
+by_report_found,R2-3,yes,16,30.5,11.5,,
+by_report_found,R4-7,no,12,9.0,1.0,,
+by_report_found,R4-7,yes,8,5.0,1.0,,
+by_emphasis,,,28,82.0,52.0,prominent,athleticism_emphasis
+by_emphasis,,,16,14.0,2.5,some,athleticism_emphasis
+by_emphasis,,,19,16.0,6.0,none,intellect_emphasis
+by_emphasis,,,11,85.0,57.0,prominent,intellect_emphasis
+by_emphasis,,,14,83.0,52.0,some,intellect_emphasis
