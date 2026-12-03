@@ -1,0 +1,35 @@
+# Collective principles for sports and game analytics
+
+**Group:** A4
+
+**Status:** Draft for group review
+
+**Repository:** [A4 shared project](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a4)
+
+## Purpose and scope
+
+These principles concern comparative work with organized sports and competitive games. They address source metrics such as engine evaluations, video-game ratings, drafted-player records, scouting descriptions, and estimated values. They are intended for researchers making or reusing small datasets alongside larger archives.
+
+## How these principles were developed
+
+The draft draws on the group proposal and the evidence already in the repository. The examples highlight different problems with measurement. The group should confirm the wording and add perspectives or disagreements before approving it.
+
+## Define the question a metric answers
+
+A metric has a producer, a purpose, a unit, and a time window. A 200-centipawn loss in Yavuz’s workflow describes a change in the engine’s evaluation, and the player’s response can identify a different turning point. In Kingsley’s work, a Transfermarkt estimate describes an estimated value at a recorded date. Keep salary, actual fee, and estimated market value separately defined. Record the metric’s source, date, scope, and settings next to its field definition.
+
+## Record why a comparison is possible
+
+A shared person or game identifier is the start of a comparison. Gavin’s study compares player ratings with one league season and uses a minimum minutes threshold. Playing time and position still affect how a per-90 rate should be read. Keep the join key, time scope, eligibility rule, and unmatched cases visible. Publish a small crosswalk and explain the rationale for important sample exclusions.
+
+## Distinguish unavailable evidence from a measured zero
+
+Jack’s scouting sample keeps records with no located report. Yavuz’s chess dataset retains games without a player review. In both cases, treating the missing field as “none” would change the apparent pattern. Use a separate flag or status where absence can have multiple meanings. Report the number of eligible records and the number actually observed before comparing groups.
+
+## Keep human judgments and proxies traceable
+
+A compact field can hide its coding rule. Jack found that his tone field mixed the amount of text with whether the report was favorable. The essay documents that conflict and excludes the field from its findings. For human-coded fields, keep the decision rule and an example, record uncertain cases, and review whether the field actually tracks the concept named in the schema. Retain evidence or derived summaries in a form appropriate to the source’s reuse conditions.
+
+## Shared resources and contributions
+
+See the [curated sources](shared-resources.md) and the [dated work log](../group-work-log.md). The findings cited here come from the individual project documents. The group should confirm contributors, discussion outcomes, and revisions before publication.
