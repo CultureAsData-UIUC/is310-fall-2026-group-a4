@@ -27,3 +27,7 @@ ChatGPT drafted the PGN parser, notebook, and essay. The parser was run against 
 **Assistant:** “The repo has seven annotated games and 43 without your judgments. Which should the final analysis use?”
 
 **User:** “Use the seven I already annotated.”
+
+## Final formatting and citation check
+
+Claude Code (Claude Opus 5.5) converted `data-essay.qmd` into the final `data-essay.md` with the course template's section headings and reproducibility bullets, and added Principle 4 to the group's collective principles. It proposed Guid and Bratko (2006) as an additional scholarly source. The title, authors, journal, volume, issue, pages, and DOI were checked against the Crossref record, and the description of the paper's method was limited to what its published abstract (via OpenAlex) states. The argument, examples, and annotations are unchanged from the author's draft.

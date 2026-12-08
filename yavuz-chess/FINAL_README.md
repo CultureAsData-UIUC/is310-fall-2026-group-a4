@@ -1,6 +1,6 @@
 # Which Move Mattered?
 
-The [data essay](data-essay.qmd) compares Yavuz’s personal chess dataset with a field-coverage audit of Lichess’s public archive. The [Milestone 2 README](README.md) records the original workflow. Its description of the final column values was provisional. Use the actual CSV and definitions below when analyzing the data.
+The [data essay](data-essay.md) compares Yavuz’s personal chess dataset with a field-coverage audit of Lichess’s public archive. The [Milestone 2 README](README.md) records the original workflow. Its description of the final column values was provisional. Use the actual CSV and definitions below when analyzing the data.
 
 | File | Purpose |
 |---|---|

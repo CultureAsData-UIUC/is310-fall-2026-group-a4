@@ -30,6 +30,10 @@ Jack’s scouting sample keeps records with no located report. Yavuz’s chess d
 
 A compact field can hide its coding rule. Jack found that his tone field mixed the amount of text with whether the report was favorable. The essay documents that conflict and excludes the field from its findings. For human-coded fields, keep the decision rule and an example, record uncertain cases, and review whether the field actually tracks the concept named in the schema. Retain evidence or derived summaries in a form appropriate to the source’s reuse conditions.
 
+## Keep Engine Evaluations and Player Judgments in Separate Fields
+
+An engine’s worst move and a player’s turning point answer different questions, so a dataset should not merge them into one “key moment” column. In [Yavuz’s Re1 game](https://lichess.org/jNNTQbfX), Stockfish identified his tenth move, Re1, as his costliest mistake, a drop of 346 centipawns. Yavuz agreed that the move was costly but picked his opponent’s later g6?? as the turning point. A single field would have kept only one of those answers, or made the agreement look like a contradiction. Record the engine’s worst move, the evaluation drop, the player’s turning point, and the review conditions as separate fields, with the engine settings documented beside them. The review conditions matter because Yavuz reviewed seven games after seeing the engine results. His judgments were anchored by the engine, so the sample cannot establish how often independent player judgments would differ from the engine.
+
 ## Shared resources and contributions
 
-See the [curated sources](shared-resources.md) and the [dated work log](../group-work-log.md). The findings cited here come from the individual project documents. The group should confirm contributors, discussion outcomes, and revisions before publication.
+Yavuz Abasiyanik contributed the chess analysis and drafted the principle on keeping engine evaluations and player judgments in separate fields. See the [curated sources](shared-resources.md) and the [dated work log](../group-work-log.md). The findings cited here come from the individual project documents. The group should confirm contributors, discussion outcomes, and revisions before publication.
