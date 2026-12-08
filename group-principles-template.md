@@ -1,7 +1,7 @@
 # Collective Principles for Working With Sports and Game Data
 
 **Group:** Group 4 
-**Contributors:** [Names]  
+**Contributors:** Yavuz Abasiyanik, [Names]  
 **Repository:** https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a4/tree/main
 
 ## Purpose and Scope
