@@ -1,7 +1,7 @@
 {
   "package": "Beyond the Ratings: EA FC 26 and Premier League Performance (IS 310 final project)",
   "author": "Gavin Wang",
-  "generated_at_utc": "2026-12-08T07:03:50+00:00",
+  "generated_at_utc": "2026-12-08T07:21:19+00:00",
   "script": "supporting_materials/code/package_check.py",
   "assistance_disclosure": "ai-chat-log.md",
   "file_count": 82,
@@ -28,8 +28,8 @@
     },
     {
       "path": "data-essay.qmd",
-      "bytes": 13289,
-      "sha256": "369249f54cc8839067ea6986b5962b3d549145f13071359631861ab799b059b8"
+      "bytes": 13284,
+      "sha256": "c49dce9ad43c9e2a88e8e21392241b7a327f896a0c70ceed8c5da5cef19df442"
     },
     {
       "path": "dataset.csv",
@@ -163,8 +163,8 @@
     },
     {
       "path": "supporting_materials/code/auto_check_identities.py",
-      "bytes": 12572,
-      "sha256": "ce9030054e8797da27191c4e300880f1048f5ca374a7736df457392af68969bc"
+      "bytes": 12567,
+      "sha256": "bce195f78219a3f56665ae63259c21dcd472411c5f9769f3b372fc8bd27fb292"
     },
     {
       "path": "supporting_materials/code/build_dataset.py",
@@ -258,13 +258,13 @@
     },
     {
       "path": "supporting_materials/code/review_identities.py",
-      "bytes": 15705,
-      "sha256": "ca8a2880c15d122f16ba57746fac3eeddfc5779f4741e704e4cca2c7630ac6eb"
+      "bytes": 15700,
+      "sha256": "26ac3ce96335856ebfd6e1a451ccc14e457e19b7a17c09441cfcfde6510850a2"
     },
     {
       "path": "supporting_materials/code/review_interpretations.py",
-      "bytes": 14078,
-      "sha256": "84c18e9fc884406c8a03a040c4b58347b53d692b700fe46a6646467eba9356c3"
+      "bytes": 14073,
+      "sha256": "219357d480ce99652f9742a4a2c87798c7441a019fab5f9e86da2bf5d88a7983"
     },
     {
       "path": "supporting_materials/code/review_sources.py",
@@ -304,7 +304,7 @@
     {
       "path": "supporting_materials/code/verification.json",
       "bytes": 1473,
-      "sha256": "c0e595c7f5249cfc17a68a4a4e362be8ccf7f33c9a8bb031092fefbb18336391"
+      "sha256": "13d9600bcce77195a0a01a4f7f75b5f472ffe10e0bbc5216da77952a25070ea6"
     },
     {
       "path": "supporting_materials/method_decisions.md",

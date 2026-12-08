@@ -75,7 +75,7 @@ At the end of the day, this dataset still reveals an angle of how video games pu
 - **Notebook and code:** [analysis.ipynb](analysis.ipynb) and [supporting_materials/code/](supporting_materials/code/) (run `python3 supporting_materials/code/validate.py --final` to check everything)
 - **Documentation:** [README.md](README.md), [method_decisions.md](supporting_materials/method_decisions.md), [audit report](supporting_materials/audit/audit_report.md), [player comparisons](player_comparisons.md)
 - **License and reuse conditions:** EA FC 26 ratings belong to EA SPORTS; FPL season data belong to the Premier League (the archive's MIT license covers its code only); the defensive stats come from premierleague.com, which allows personal use with credit. Credit these sources and check their terms before redistributing the raw files. FBref data were not used because its terms forbid use with AI tools. Project code and documentation follow the repository license.
-- **Suggested citation:** Wang, G. (2026). *Beyond the Ratings: EA FC 26 and Premier League Performance* [Dataset and data essay]. IS 310 Culture as Data, University of Illinois Urbana-Champaign. https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a4/tree/main/is310-milestone2-gavin
+- **Suggested citation:** Wang, G. (2026). *Beyond the Ratings: EA FC 26 and Premier League Performance* [Dataset and data essay]. IS 310 Culture as Data, University of Illinois Urbana-Champaign. https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a4/tree/main/is310-final-gavin
 
 ## Works Cited
 

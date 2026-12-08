@@ -7,7 +7,7 @@ Scope (see MUST_REVIEW in validate.py): the 13 explicit alias proposals must be
 reviewed. Unique full-name matches are not reviewed by default; `apply` labels
 them name_match_unreviewed so they are never mistaken for verified rows.
 
-Run from the project folder (is310-milestone2-gavin):
+Run from the project folder (is310-final-gavin):
   python3 supporting_materials/code/review_identities.py              review the next alias players
   python3 supporting_materials/code/review_identities.py --all        also review name matches (optional)
   python3 supporting_materials/code/review_identities.py status       show progress

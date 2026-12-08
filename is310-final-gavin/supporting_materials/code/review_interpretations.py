@@ -5,7 +5,7 @@ each one; an override needs a written reason. Every decision is appended to
 inputs/interpretation_review_log.csv, and `apply` writes the final
 inputs/player_interpretations.csv from that log.
 
-Run from the project folder (is310-milestone2-gavin):
+Run from the project folder (is310-final-gavin):
   python3 supporting_materials/code/review_interpretations.py init     archive Milestone 2 notes, start fresh (once)
   python3 supporting_materials/code/review_interpretations.py          review (flagged players one by one, then the rest)
   python3 supporting_materials/code/review_interpretations.py status   progress and changes so far

@@ -7,7 +7,7 @@
 | Contributor | Project and materials |
 |---|---|
 | Jack Goby | [Quarterback scouting language and the NFL draft](jack-project/data-essay.md). [Data, code, and notebook](jack-project/). |
-| Gavin Wang | [EA FC 26 ratings and Premier League performance](is310-milestone2-gavin/README.md). [Data and source notes](is310-milestone2-gavin/). |
+| Gavin Wang | [EA FC 26 ratings and Premier League performance](is310-final-gavin/README.md). [Data and source notes](is310-final-gavin/). |
 | Kingsley Osei-Tutu | [Ballon d’Or-ranked players and estimated values](Kingsley/documentation.md). [Data and scripts](Kingsley/). |
 | Yavuz Abasiyanik | [Stockfish, Lichess, and the player’s account](yavuz-chess/data-essay.md). [Data, instructions, code, and notebook](yavuz-chess/FINAL_README.md). |
 | Andres Bustamante | [Football injuries by position in the proposal](checkpoint1.md#andres-bustamante). Add the delivery link after confirming the project location with Andres. |

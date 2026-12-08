@@ -6,7 +6,7 @@ name_match_auto_checked; anything flagged stays name_match_unreviewed for a
 human to look at. The 13 human-reviewed aliases are checked too, but only to
 compare the script with Gavin's decisions.
 
-Run from the project folder (is310-milestone2-gavin):
+Run from the project folder (is310-final-gavin):
   python3 supporting_materials/code/auto_check_identities.py           run checks and write the audit report
   python3 supporting_materials/code/auto_check_identities.py --apply   also label passing name matches
 

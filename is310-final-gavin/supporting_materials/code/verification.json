@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-08T07:03:50+00:00",
+  "checked_at_utc": "2026-12-08T07:21:19+00:00",
   "script": "supporting_materials/code/package_check.py",
   "all_checks_passed": true,
   "checks": {
@@ -13,7 +13,7 @@
     },
     "unit_tests": {
       "passed": true,
-      "summary": "Ran 23 tests in 1.858s"
+      "summary": "Ran 23 tests in 1.838s"
     },
     "dataset_rebuild": {
       "passed": true,

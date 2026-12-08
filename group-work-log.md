@@ -32,7 +32,7 @@ The dated entries above record the meetings and contributions already entered. T
 
 | Contributor | Work visible in the repository |
 |---|---|
-| Gavin Wang | [EA FC 26 dataset, cross-source comparisons, and research notes](is310-milestone2-gavin/). |
+| Gavin Wang | [EA FC 26 dataset, cross-source comparisons, and research notes](is310-final-gavin/). |
 | Jack Goby | [Quarterback scouting data, audit code, notebook, and draft essay](jack-project/). |
 | Kingsley Osei-Tutu | [Ballon d’Or and market-value records, matching code, and documentation](Kingsley/). |
 | Yavuz Abasiyanik | [Chess game dataset and engine script](yavuz-chess/README.md), with a [final analysis draft and reproducibility guide](yavuz-chess/FINAL_README.md) prepared with documented AI assistance. |
