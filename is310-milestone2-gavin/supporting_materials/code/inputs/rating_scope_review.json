@@ -1,11 +1,12 @@
 {
-  "decision": "pending",
-  "reviewer": "",
-  "date": "",
-  "evidence": "",
-  "known": "Kaggle v1 initial upload 2025-11-24; card URLs explicitly contain FC26; effective rating date and launch-base scope not independently verified.",
+  "decision": "verified_launch_base",
+  "reviewer": "Gavin Wang",
+  "date": "2026-12-07",
+  "evidence": "Gavin's reasoning (stated in chat, recorded by Claude): EA FC adds new young players for big clubs with each update, so the total player count changes between patches. The Kaggle v1 file has exactly 17,873 players, the same as EA's FC26 ratings database at launch (later copies of EA's database list 18,058), so the file matches the launch version. Supporting evidence: audit/rating_database_check.json (row count, EA's note that the table shows launch base items, Ratings Reload as separate cards); inputs/source_checks.csv (10 players matched to launch-time sources, 4 spot-checked by Gavin).",
+  "known": "Before review (Milestone 2): Kaggle v1 initial upload 2025-11-24; card URLs explicitly contain FC26; effective rating date and launch-base scope not independently verified.",
   "permitted_decisions": [
     "verified_launch_base",
     "accept_frozen_extract_with_limitations"
-  ]
+  ],
+  "remaining_caveat": "Launch ratings were set after the 2024-25 season ended, so they may use that season's performance; the comparison is not a prediction test."
 }

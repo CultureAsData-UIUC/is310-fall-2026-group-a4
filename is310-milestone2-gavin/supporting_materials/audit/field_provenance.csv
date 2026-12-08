@@ -1,0 +1,61 @@
+field,source,defined_by,transformation
+record_id,project,project code,record_id built from FPL id; sample_key = SHA-256('310:element_type:id') used to order the sample
+sample_key,project,project code,record_id built from FPL id; sample_key = SHA-256('310:element_type:id') used to order the sample
+fpl_id,"FPL archive (vaastav, pinned commit)","Fantasy Premier League (Premier League), copied by the archive maintainer",copied unchanged; fpl_role recoded from element_type 2/3/4 to DEF/MID/FWD
+fpl_code,"FPL archive (vaastav, pinned commit)","Fantasy Premier League (Premier League), copied by the archive maintainer",copied unchanged; fpl_role recoded from element_type 2/3/4 to DEF/MID/FWD
+fpl_name,"FPL archive (vaastav, pinned commit)","Fantasy Premier League (Premier League), copied by the archive maintainer",copied unchanged; fpl_role recoded from element_type 2/3/4 to DEF/MID/FWD
+fpl_role,"FPL archive (vaastav, pinned commit)","Fantasy Premier League (Premier League), copied by the archive maintainer",copied unchanged; fpl_role recoded from element_type 2/3/4 to DEF/MID/FWD
+minutes,"FPL archive (vaastav, pinned commit)","Fantasy Premier League (Premier League), copied by the archive maintainer",copied unchanged; fpl_role recoded from element_type 2/3/4 to DEF/MID/FWD
+starts,"FPL archive (vaastav, pinned commit)","Fantasy Premier League (Premier League), copied by the archive maintainer",copied unchanged; fpl_role recoded from element_type 2/3/4 to DEF/MID/FWD
+goals,"FPL archive (vaastav, pinned commit)","Fantasy Premier League (Premier League), copied by the archive maintainer",copied unchanged; fpl_role recoded from element_type 2/3/4 to DEF/MID/FWD
+fpl_clean_sheets,"FPL archive (vaastav, pinned commit)","Fantasy Premier League (Premier League), copied by the archive maintainer",copied unchanged; fpl_role recoded from element_type 2/3/4 to DEF/MID/FWD
+fpl_assists,FPL archive,FPL's own assist rules (broader than official assists),copied unchanged
+xg,FPL archive,"Opta expected-goals models, as published by FPL",copied unchanged
+xa,FPL archive,"Opta expected-goals models, as published by FPL",copied unchanged
+club_2024_25_end,FPL archive teams file,FPL,team id replaced by team name; club at the END of 2024-25 only
+goals_p90,derived,project code,"90 x count / FPL minutes, rounded to 6 decimals"
+fpl_assists_p90,derived,project code,"90 x count / FPL minutes, rounded to 6 decimals"
+xg_p90,derived,project code,"90 x count / FPL minutes, rounded to 6 decimals"
+xa_p90,derived,project code,"90 x count / FPL minutes, rounded to 6 decimals"
+pl_def_minutes,Premier League website (collected 2026-12-07),Premier League / its data provider,read from each defender's Stats page with the 2024/25 filter; kept only if minutes within 40 of FPL
+pl_tackles,Premier League website (collected 2026-12-07),Premier League / its data provider,read from each defender's Stats page with the 2024/25 filter; kept only if minutes within 40 of FPL
+pl_interceptions,Premier League website (collected 2026-12-07),Premier League / its data provider,read from each defender's Stats page with the 2024/25 filter; kept only if minutes within 40 of FPL
+pl_blocks,Premier League website (collected 2026-12-07),Premier League / its data provider,read from each defender's Stats page with the 2024/25 filter; kept only if minutes within 40 of FPL
+tackles_interceptions_p90,derived,project code,90 x (tackles + interceptions) / PL minutes
+ea_id,"Kaggle FC26 v1 (flynn28), copied from EA's ratings site","EA SPORTS (ratings); Kaggle uploader (collection, undocumented)",copied unchanged from EAFC26-Men.csv
+player_name,"Kaggle FC26 v1 (flynn28), copied from EA's ratings site","EA SPORTS (ratings); Kaggle uploader (collection, undocumented)",copied unchanged from EAFC26-Men.csv
+club_fc26,"Kaggle FC26 v1 (flynn28), copied from EA's ratings site","EA SPORTS (ratings); Kaggle uploader (collection, undocumented)",copied unchanged from EAFC26-Men.csv
+ea_position,"Kaggle FC26 v1 (flynn28), copied from EA's ratings site","EA SPORTS (ratings); Kaggle uploader (collection, undocumented)",copied unchanged from EAFC26-Men.csv
+ea_ovr,"Kaggle FC26 v1 (flynn28), copied from EA's ratings site","EA SPORTS (ratings); Kaggle uploader (collection, undocumented)",copied unchanged from EAFC26-Men.csv
+ea_pac,"Kaggle FC26 v1 (flynn28), copied from EA's ratings site","EA SPORTS (ratings); Kaggle uploader (collection, undocumented)",copied unchanged from EAFC26-Men.csv
+ea_sho,"Kaggle FC26 v1 (flynn28), copied from EA's ratings site","EA SPORTS (ratings); Kaggle uploader (collection, undocumented)",copied unchanged from EAFC26-Men.csv
+ea_pas,"Kaggle FC26 v1 (flynn28), copied from EA's ratings site","EA SPORTS (ratings); Kaggle uploader (collection, undocumented)",copied unchanged from EAFC26-Men.csv
+ea_dri,"Kaggle FC26 v1 (flynn28), copied from EA's ratings site","EA SPORTS (ratings); Kaggle uploader (collection, undocumented)",copied unchanged from EAFC26-Men.csv
+ea_def,"Kaggle FC26 v1 (flynn28), copied from EA's ratings site","EA SPORTS (ratings); Kaggle uploader (collection, undocumented)",copied unchanged from EAFC26-Men.csv
+ea_phy,"Kaggle FC26 v1 (flynn28), copied from EA's ratings site","EA SPORTS (ratings); Kaggle uploader (collection, undocumented)",copied unchanged from EAFC26-Men.csv
+ea_profile_url_as_recorded,"Kaggle FC26 v1 (flynn28), copied from EA's ratings site","EA SPORTS (ratings); Kaggle uploader (collection, undocumented)",copied unchanged from EAFC26-Men.csv
+ea_dataset_version,Kaggle metadata,Kaggle,copied
+ea_dataset_uploaded_utc,Kaggle metadata,Kaggle,copied
+ea_rating_effective_date,project review,Gavin's scope decision (rating_scope_review.json),set from the recorded decision
+ea_launch_scope_status,project review,Gavin's scope decision (rating_scope_review.json),set from the recorded decision
+ea_source_locator,project,project code,pointer to the exact source row
+season_source_locator,project,project code,pointer to the exact source row
+match_method,project review,identity crosswalk (Gavin's review + automated checks),joined from identity_crosswalk.csv
+identity_review_status,project review,identity crosswalk (Gavin's review + automated checks),joined from identity_crosswalk.csv
+competition,project,project code,fixed text
+season,project,project code,fixed text
+computed_context,project,project code,fixed text
+chosen_dimension,derived,project rule (method_decisions.md),position pairing; percentiles within each group of 20; 33-point rule
+primary_metric,derived,project rule (method_decisions.md),position pairing; percentiles within each group of 20; 33-point rule
+rating_percentile,derived,project rule (method_decisions.md),position pairing; percentiles within each group of 20; 33-point rule
+stat_percentile,derived,project rule (method_decisions.md),position pairing; percentiles within each group of 20; 33-point rule
+percentile_gap,derived,project rule (method_decisions.md),position pairing; percentiles within each group of 20; 33-point rule
+suggested_category,derived,project rule (method_decisions.md),position pairing; percentiles within each group of 20; 33-point rule
+alignment_judgment,project review,Gavin (interpretation_review_log.csv),latest decision per player
+review_note,project review,Gavin (interpretation_review_log.csv),latest decision per player
+reviewed_by,project review,Gavin (interpretation_review_log.csv),latest decision per player
+review_date,project review,Gavin (interpretation_review_log.csv),latest decision per player
+review_status,project review,Gavin (interpretation_review_log.csv),latest decision per player
+evidence_note,derived,review_interpretations.py,generated text from dataset values
+limitation_note,derived,review_interpretations.py,generated text from dataset values
+note_source,derived,review_interpretations.py,generated text from dataset values

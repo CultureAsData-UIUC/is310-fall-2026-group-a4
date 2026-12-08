@@ -1,0 +1,117 @@
+{
+  "generated": "2026-12-08",
+  "script": "supporting_materials/code/audit.py",
+  "provenance": {
+    "dataset_columns": 60,
+    "columns_with_documented_source": 60,
+    "columns_without_entry": [],
+    "sources": [
+      "Kaggle FC26 v1 (EA ratings, uploader undocumented)",
+      "FPL archive (vaastav, pinned commit)",
+      "Premier League website (defensive stats, collected by Claude in the browser, minutes cross-checked)"
+    ]
+  },
+  "coverage": {
+    "kaggle_men_rows": 16228,
+    "fpl_rows": 804,
+    "fpl_eligible_900": 295,
+    "fpl_has_tackles_or_interceptions_2024_25": false,
+    "dataset_missing": {
+      "pl_def_minutes": 40,
+      "pl_tackles": 40,
+      "pl_interceptions": 40,
+      "pl_blocks": 41,
+      "tackles_interceptions_p90": 40,
+      "review_note": 42
+    }
+  },
+  "positions": {
+    "agree": 51,
+    "disagree": 9,
+    "disagree_not_explained_by_wide_roles": 2,
+    "examples": [
+      "Anthony Elanga: FPL MID, EA RW",
+      "Bukayo Saka: FPL MID, EA RW",
+      "Phil Foden: FPL MID, EA RW",
+      "Mathys Tel: FPL MID, EA ST",
+      "Mohammed Kudus: FPL MID, EA RW",
+      "Jérémy Doku: FPL MID, EA LW",
+      "Iliman Ndiaye: FPL FWD, EA LM",
+      "Matheus Cunha: FPL FWD, EA CAM",
+      "Cody Gakpo: FPL FWD, EA LM"
+    ]
+  },
+  "testability": {
+    "face_and_overall": {
+      "partial": 3,
+      "none": 4
+    },
+    "detailed_attributes": {
+      "partial": 7,
+      "none": 22
+    },
+    "fully_testable": 0,
+    "total_attributes_considered": 36
+  },
+  "sample_vs_population": [
+    {
+      "role": "DEF",
+      "eligible": 117,
+      "sampled": 20,
+      "chance_of_selection": 0.171,
+      "median_minutes_eligible": 2081.0,
+      "median_minutes_sample": 2674.0,
+      "median_goals_p90_eligible": 0.029,
+      "median_goals_p90_sample": 0.055,
+      "median_xa_p90_eligible": 0.041,
+      "median_xa_p90_sample": 0.066
+    },
+    {
+      "role": "MID",
+      "eligible": 148,
+      "sampled": 20,
+      "chance_of_selection": 0.135,
+      "median_minutes_eligible": 1979.0,
+      "median_minutes_sample": 2068.0,
+      "median_goals_p90_eligible": 0.132,
+      "median_goals_p90_sample": 0.191,
+      "median_xa_p90_eligible": 0.114,
+      "median_xa_p90_sample": 0.118
+    },
+    {
+      "role": "FWD",
+      "eligible": 30,
+      "sampled": 20,
+      "chance_of_selection": 0.667,
+      "median_minutes_eligible": 2154.0,
+      "median_minutes_sample": 2268.5,
+      "median_goals_p90_eligible": 0.43,
+      "median_goals_p90_sample": 0.465,
+      "median_xa_p90_eligible": 0.067,
+      "median_xa_p90_sample": 0.068
+    }
+  ],
+  "cross_source_minutes_defenders": {
+    "n": 20,
+    "max_abs_difference": 13,
+    "mean_difference_pl_minus_fpl": 4.0
+  },
+  "earlier_audit_files": {
+    "identity": [
+      "code/inputs/identity_review_log.csv",
+      "code/inputs/identity_crosswalk.csv",
+      "audit/identity_auto_checks.csv",
+      "audit/identity_auto_check_summary.json",
+      "code/inputs/club_change_evidence.csv"
+    ],
+    "rating_date": [
+      "audit/rating_database_check.json",
+      "code/inputs/source_checks.csv",
+      "code/inputs/rating_scope_review.json"
+    ],
+    "interpretation": [
+      "code/inputs/interpretation_review_log.csv",
+      "code/inputs/player_interpretations_milestone2.csv"
+    ]
+  }
+}

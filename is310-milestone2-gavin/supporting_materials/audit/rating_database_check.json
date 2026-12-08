@@ -1,0 +1,43 @@
+{
+  "generated": "2026-12-07",
+  "script": "supporting_materials/code/check_rating_database.py",
+  "kaggle_rows": {
+    "EAFC26-Men.csv": 16228,
+    "EAFC26-Women.csv": 1645,
+    "EAFC26.csv": 17873
+  },
+  "combined_unique_ids": 17873,
+  "men_plus_women_equals_combined": true,
+  "ea_stated_launch_count": 17873,
+  "combined_rows_equal_ea_stated_count": true,
+  "max_rank": 17873,
+  "rows_with_ea_ratings_url": 17873,
+  "rows_with_fc26_card_image": 17873,
+  "genders": {
+    "M": 16228,
+    "F": 1645
+  },
+  "external_evidence_ai_found": [
+    {
+      "claim": "EA's FC26 ratings table reflects Gold, Silver and Bronze Ultimate Team items available at launch, and excludes items added after release and live form updates in other modes.",
+      "source": "EA SPORTS FC 26 Player Ratings database (note under the table)",
+      "url": "https://www.ea.com/games/ea-sports-fc/ratings"
+    },
+    {
+      "claim": "EA's ratings database listed 17,873 results; some later-indexed copies list 18,058 (players added later).",
+      "source": "EA SPORTS FC 26 Player Ratings database, paged listing",
+      "url": "https://www.ea.com/games/ea-sports-fc/ratings?page=177"
+    },
+    {
+      "claim": "Ratings Reload (from 10 Oct 2025) delivered community-requested changes as new FUT squads/cards, not by editing base items (e.g. Mateta base 82, separate Reload card 85).",
+      "source": "EA news: Football Ultimate Team 26 - Ratings Reload",
+      "url": "https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-ratings-reload"
+    }
+  ],
+  "what_this_supports": "The v1 extract is a complete copy of EA's FC26 ratings database at the time it listed 17,873 players, and EA describes that database as launch base items.",
+  "what_this_does_not_prove": [
+    "The uploader did not document how or exactly when the data was collected.",
+    "EA's note was read from search results, not from a dated page capture.",
+    "Launch ratings were still set after the 2024-25 season, so they may use that season's performance."
+  ]
+}

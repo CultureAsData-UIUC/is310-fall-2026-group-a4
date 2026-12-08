@@ -1,0 +1,17 @@
+{
+  "source": "Official Premier League website, player profile > Stats tab, season filter set to 2024/25",
+  "source_url_pattern": "https://www.premierleague.com/en/players/{pl_player_id}/{slug}/stats",
+  "collected_at_utc": "2026-12-08T00:32:27+00:00",
+  "collected_by": "Claude (AI) using the Claude desktop app's built-in browser, one page per player, at Gavin's request; browser pane visible to Gavin during collection",
+  "method": "Page text read after selecting 2024/25 in the page's own season filter. A reading was kept only if the page said 2024/25 and its Minutes Played was within 40 minutes of the FPL 2024-25 minutes for the same player (all 20 within 13).",
+  "fields": "pl_minutes, tackles ('Total Tackles'), interceptions, blocks as displayed in the Defence section; clearances are not shown on this page",
+  "id_link": "pl_player_id equals the FPL 'code' field (the Premier League's own player id), so no name matching was needed",
+  "terms": "premierleague.com Terms of Use allow material to be used for private and personal use when credited to the Premier League (www.premierleague.com). Facts recorded for 20 players for a student project; credit the source when reusing.",
+  "known_issues": [
+    "Earlier attempts in the same session briefly showed 2026/27 values when the filter had not applied; those readings were discarded and not saved.",
+    "Ian Maatsen's 2024/25 page shows no Blocks row; value left blank."
+  ],
+  "sha256": "dfee58aacff878b3f0dd51210ec2060b21b390a0211a71efe98551e9c7476632",
+  "bytes": 2722,
+  "rows": 20
+}

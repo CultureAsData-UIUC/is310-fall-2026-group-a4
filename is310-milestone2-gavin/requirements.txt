@@ -1,0 +1,5 @@
+# Only needed for the analysis notebook (analysis.ipynb) and make_figures.py.
+# The build, validation, review and audit scripts use the Python standard library only.
+pandas>=1.5
+matplotlib>=3.6
+ipykernel

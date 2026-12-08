@@ -1,0 +1,30 @@
+source,field,rows,missing
+Kaggle EAFC26-Men.csv,Alternative positions,16228,5743
+Kaggle EAFC26-Men.csv,GK Diving,16228,14412
+Kaggle EAFC26-Men.csv,GK Handling,16228,14412
+Kaggle EAFC26-Men.csv,GK Kicking,16228,14412
+Kaggle EAFC26-Men.csv,GK Positioning,16228,14412
+Kaggle EAFC26-Men.csv,GK Reflexes,16228,14412
+FPL players 2024-25 (all 804),birth_date,804,162
+FPL players 2024-25 (all 804),chance_of_playing_next_round,804,201
+FPL players 2024-25 (all 804),chance_of_playing_this_round,804,201
+FPL players 2024-25 (all 804),corners_and_indirect_freekicks_order,804,729
+FPL players 2024-25 (all 804),corners_and_indirect_freekicks_text,804,804
+FPL players 2024-25 (all 804),direct_freekicks_order,804,739
+FPL players 2024-25 (all 804),direct_freekicks_text,804,804
+FPL players 2024-25 (all 804),ep_next,804,3
+FPL players 2024-25 (all 804),news,804,561
+FPL players 2024-25 (all 804),news_added,804,201
+FPL players 2024-25 (all 804),penalties_order,804,754
+FPL players 2024-25 (all 804),penalties_text,804,804
+FPL players 2024-25 (all 804),region,804,98
+FPL players 2024-25 (all 804),squad_number,804,804
+FPL players 2024-25 (all 804),team_join_date,804,99
+PL defence (20),blocks,20,1
+PL defence (20),blocks_note,20,19
+dataset.csv (60),pl_def_minutes,60,40
+dataset.csv (60),pl_tackles,60,40
+dataset.csv (60),pl_interceptions,60,40
+dataset.csv (60),pl_blocks,60,41
+dataset.csv (60),tackles_interceptions_p90,60,40
+dataset.csv (60),review_note,60,42

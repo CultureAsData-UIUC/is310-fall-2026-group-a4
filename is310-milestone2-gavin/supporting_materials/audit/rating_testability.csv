@@ -1,0 +1,37 @@
+ea_attribute,group,closest_stat_here,testable,why
+SHO,Shooting (face),"goals_p90, xg_p90",partial,"outcomes of shooting, shaped by chances, role and penalties"
+PAS,Passing (face),"xa_p90, fpl_assists_p90",partial,"only chance creation; no completed, long or progressive passing"
+DEF,Defending (face),tackles + interceptions (defenders only),partial,counts of actions; depend on team style; no positioning
+PAC,Pace (face),none,none,no speed data
+DRI,Dribbling (face),none,none,no carries or take-ons in the sources used
+PHY,Physicality (face),none,none,"no duels, aerials or physical data"
+OVR,Overall,none,none,a weighted mix of attributes; no single stat compares
+Finishing,Shooting detail,goals_p90 vs xg_p90,partial,"goals minus xG is a rough, noisy finishing signal"
+Positioning,Shooting detail,xg_p90,partial,xG partly reflects getting into good spots
+Penalties,Shooting detail,none,none,penalty attempts not separated
+Shot Power,Shooting detail,none,none,
+Long Shots,Shooting detail,none,none,
+Volleys,Shooting detail,none,none,
+Vision,Passing detail,xa_p90,partial,xA rewards passes that create shots
+Crossing,Passing detail,xa_p90,partial,crosses that lead to shots only
+Short Passing,Passing detail,none,none,
+Long Passing,Passing detail,none,none,
+Free Kick Accuracy,Passing detail,none,none,
+Curve,Passing detail,none,none,
+Interceptions,Defending detail,pl_interceptions (defenders only),partial,"direct count, but no opportunities"
+Standing Tackle,Defending detail,pl_tackles (defenders only),partial,tackles not split by type
+Sliding Tackle,Defending detail,pl_tackles (defenders only),partial,tackles not split by type
+Def Awareness,Defending detail,none,none,
+Heading Accuracy,Defending detail,none,none,
+Acceleration,Pace detail,none,none,
+Sprint Speed,Pace detail,none,none,
+Dribbling,Dribbling detail,none,none,
+Agility,Dribbling detail,none,none,
+Balance,Dribbling detail,none,none,
+Reactions,Dribbling detail,none,none,
+Ball Control,Dribbling detail,none,none,
+Composure,Dribbling detail,none,none,
+Jumping,Physical detail,none,none,
+Stamina,Physical detail,none,none,
+Strength,Physical detail,none,none,
+Aggression,Physical detail,none,none,

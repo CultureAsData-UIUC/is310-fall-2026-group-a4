@@ -48,11 +48,13 @@ class WorkflowTests(unittest.TestCase):
             self.assertEqual(target.read_bytes(), original)
 
     def test_candidate_validation_and_final_gate(self):
+        # Milestone 2 expected --final to fail while reviews were pending. After the
+        # Dec 2026 identity, source-check and scope reviews it should pass; the gate's
+        # failure cases are tested directly in test_identity_review.py and test_source_checks.py.
         candidate = subprocess.run([sys.executable, str(ROOT / "supporting_materials/code/validate.py")], capture_output=True, text=True)
         self.assertEqual(candidate.returncode, 0, candidate.stdout + candidate.stderr)
         final = subprocess.run([sys.executable, str(ROOT / "supporting_materials/code/validate.py"), "--final"], capture_output=True, text=True)
-        self.assertEqual(final.returncode, 1)
-        self.assertIn("NOT READY", final.stdout)
+        self.assertEqual(final.returncode, 0, final.stdout + final.stderr)
 
     def test_tampered_output_is_rejected(self):
         with tempfile.TemporaryDirectory() as directory:

@@ -1,0 +1,283 @@
+---
+title: "Beyond the Ratings"
+subtitle: "EA FC 26 and Premier League Performance"
+author: "Gavin Wang"
+date: "2026-12-11"
+group: "A4"
+format:
+  html:
+    toc: true
+    code-fold: true
+---
+
+<!--
+SETUP NOTES (delete before submitting)
+- Template from the course site. Instructional comments are kept; delete them all before submitting.
+- Under each section there is a POINT LIST comment: your ideas from chat put in order, with checked evidence
+  attached, organised with AI help (option 2, chosen Dec 7). The sentences are yours to write.
+- Word target ~1,500, hard limit 1,750 (captions, tables, references and code do not count).
+- Folder layout differs a little from the template's suggestion (figures/ instead of images/, supporting_materials/code/
+  instead of code/). Relative paths below already point to the right places.
+-->
+
+::: {.callout-important}
+## Data Essay Length
+
+Your final data essay should be approximately **1,500 words and must not exceed 1,750 words**. References, figure captions, tables, and code do not count toward this limit.
+
+Prioritize specific evidence from your datasets, code, and project process over general background or broad claims. Include at least two concrete examples from your data, a meaningful methodological decision or failure, relevant computational evidence, and an important limitation or unresolved uncertainty.
+
+*Delete this instructional callout before submitting your final essay.*
+:::
+
+## Introduction
+
+<!--
+Introduce the cultural topic, the central question, and your main argument. Briefly identify both the dataset you created and the existing data you audited. Explain why examining them together matters. You may also include some of the documentation or background research you produced for Milestone 1.
+-->
+
+<!--
+POINT LIST - how to read it
+  [G] = your idea, from your notes in chat (Dec 7). [E] = evidence to cite (checked against the data).
+  [S] = my suggestion - use only if you agree. Write each point as 1-2 sentences in your own words.
+  Delete these comments before submitting.
+
+INTRODUCTION (~150 words)
+1. [G] As a fan: curious how real players relate to the numbers behind the game.
+2. [G] Manager Mode: you pick fast players with lower overall over slow players with higher overall,
+   because the fast ones are basically always better in the game. Osimhen vs Kane.
+   [E] FC 26 (Kaggle file): Kane 89 overall, 64 pace; Osimhen 87 overall, 92 pace.
+3. Bridge idea: the numbers shape how fans choose and judge players -> where do they come from, and what
+   can real data check? [E] Campbell & Maloney (2022): ratings are made by people (EA producers,
+   about 400 contributors, 6,000+ volunteer reviewers).
+4. Research question (copy from README).
+5. The two datasets, one line each: the 60-player dataset you built; the Kaggle FC 26 file and the FPL
+   archive you audited.
+6. Argument A in your words. Pieces: ratings and stats line up where both measure something you can see
+   and count (shooting vs goals, passing vs chance creation); they split where EA rates something public
+   stats don't record (defending - and pace has no data at all).
+
+-->
+
+The initial idea for this dataset came from my curiosity about how real-life football players were transformed
+into figures in video games. Especially in the game, there was always a scenario where most players would choose the player
+with the highest pace instead of the highest rating, although the latter is supposed to be better according to the game.
+These numbers shape how fans like me choose and judge players, so I was always curious about the logic behind them.
+Campbell & Maloney (2022) revealed that ratings are made by people: EA had a group of around 25 producers, 400 contributors and 6,000+
+volunteer reviewers building this giant dataset together. This leads to my research question: What do the similarities and
+differences between EA FC 26 player ratings and real-life Premier League performance statistics reveal about the limitations of
+representing soccer players through numerical data? To find out, I built a 60-player dataset of EA FC figures to compare
+them with their real-life originals using Premier League stats. Overall, I would say that ratings and statistics match
+up when both are measuring something easy to record and count (such as shooting and scoring), while they contradict when
+measuring things that are hard to record or put into numbers (such as defensive awareness and pace).
+
+
+## Creating the Custom Dataset
+
+<!--
+Explain:
+- what cultural materials you selected and where they came from;
+- how those materials became a working representation;
+- how that representation became structured records;
+- what your fields, categories, values, and identifiers mean;
+- what you included or excluded and which choices required interpretation;
+- how computation helped you collect, structure, or check the data.
+- how your process changed over time and any pivots you made in response to challenges or discoveries.
+
+Link to the complete dataset, documentation, notebook, and supporting code in your group's GitHub repository. You are welcome to use supporting visualizations or tables or code excerpts to illustrate your process, but do not include the complete dataset or code in the essay. You may also reuse some of the documentation you produced for Milestone 2.
+-->
+
+<!--
+CREATING THE CUSTOM DATASET (~300 words)
+1. Sources, one or two sentences; point to the README for detail.
+   [E] Kaggle FC 26 v1 (17,873 players); FPL archive 2024-25 (804 players); premierleague.com defensive
+   stats for the 20 defenders.
+2. Selection. [E] 900+ minutes = 10 full matches. 295 eligible (117 DEF, 148 MID, 30 FWD); 20 per position
+   picked by a fixed hashed order, not by rating. Why 900: below it one goal swings a per-90 rate a lot;
+   above it too few forwards are left (exactly 20 at 1,800, so no real sampling). (method_decisions.md)
+3. How a player becomes comparable: per-90 rate -> percentile within his position -> gap -> match / above /
+   below (33-point cut-off). One rating-stat pair per position (table in README).
+4. Identity join. [E] No shared ID between EA and FPL, so names had to be matched.
+   [G] Checking the 13 hard cases by hand was very worth it; the other 47 were simple enough for an
+   automated tool. [E] João Pedro had two EA records; Moreno had moved to Girona. The automatic check caught
+   3,523 of 3,540 deliberately wrong pairs (99.5%) without using names.
+5. THE PIVOT - main story, ~120 words. [G] Tell the two problems as one chain:
+   a. [E] Milestone 2 used four AI-drafted labels: broadly_consistent, apparent_tension, mixed_evidence,
+      insufficient_evidence, with no fixed rule. Example: Muniz (943 min) got apparent_tension while
+      Calafiori (978 min) got insufficient_evidence.
+      [G] Two of them felt like the same thing, and they were vague and hard to understand for a future
+      researcher reading the data.
+   b. [E] The problem was worst for defenders: 7 defenders were "not testable" because clean sheets (a
+      team result) were the only defensive stat; they were part of the 17 "insufficient evidence" players.
+   c. [E] The hunt: FPL only began recording tackles in 2025-26; FBref's terms forbid using its data with
+      AI; so defensive stats came from the official Premier League site (minutes checked against FPL).
+   d. [G] With a real stat for every player, "insufficient evidence" could go; three plain categories
+      with one rule replaced the four.
+6. One sentence on computation: scripts build the dataset and validate.py re-checks it (link the code folder).
+-->
+
+The initial custom dataset took its ratings from a Kaggle FC 26 v1 Database, which should be the launch ratings released after the 24/25 season. We were able to confirm this during the audit, detailed explanations can be found in the [audit report](supporting_materials/audit/audit_report.md) and [README](README.md). However, 17873 players was too much for the project, so we narrowed down to players with 900+ minutes in the premier league (the league with most popularity and which the FPL publishes stats for), which left us 295 eligible out of FPL's 804 players, we then randomly picked 20 out of each position (attack, midfield, defense) to form this initial dataset. The 900 minute threshold is because of multiple reasons, the first being that below 900 minutes, the goal per 90 rate gets effected by extreme samples a lot, and that 10 games is basically the measure of whether a player is a solid rotation choice for the team.
+
+With this dataset created and verified, we went on and compared each players EA rating with his FPL and [premierleague.com](https://www.premierleague.com) stats to see how players matched with their digital figures. The milestone two comparison was mostly AI work, and it resulted in unclear comparisons with no actual fixed formula for the comparison, making it confusing and the results inconsistent. It was particularly a disaster for defenders, because clean sheets don't quite reflect a defender's own defensive abilities, but the team's overall defensive quality, so most the defender's labels in milestone 2 was "insufficient evidence" (11 of 20). To make up for the defenders, we went on a searched tackle and interception stats for defenders. We initially went for FPL, but they only recorded tackles starting 25/26 season. FBref had them, but they strictly said no to using their data with AI tools, so we then captured those data on the official Premier league site.
+
+For the final milestone, we developed a framework to compare player's digital figures with their actual stats. Detailed information about this framework can be found in the [README](README.md#how-the-comparison-works), in short it compares each position’s player’s ratings to a specific real-life stat to form more consistent results, producing three categories: match (performance matches rating), above (performance above rating), below (performance below rating).
+
+## Auditing Existing Culture as Data
+
+<!--
+Identify who created or maintains the existing data, why it was created, and what sources it represents. Explain your audit question, computational method, evidence, and findings. Discuss provenance, categories, omissions, distortions,
+access conditions, or other relevant limitations.
+-->
+
+<!--
+AUDITING EXISTING CULTURE AS DATA (~350 words)
+1. Who made it and why. [E] EA's ratings: producers, contributors and volunteer reviewers, made for a game
+   (Campbell & Maloney). The Kaggle file: one uploader's copy with almost no documentation. FPL data: the
+   Premier League's fantasy game, saved on GitHub by a volunteer. Neither was made for research.
+2. Audit question: what can each dataset actually support? Method: audit.py tables (field provenance,
+   missing values, positions, what can be tested).
+3. FINDING B - most words, it surprised you most.
+   [G] You always thought the real world had plenty of data to fill the gaps; the databases had much less
+   information than you expected.
+   [E] EA gives every player all 36 attributes, no blanks. Of those 36: 10 partly testable, 0 fully, 26 with
+   no matching stat (Figure 2). Pace has no speed data at all - links back to your Osimhen example.
+   FPL has no tackles or interceptions before 2025-26. Even the PL site has gaps (Maatsen has no blocks row).
+4. FINDING C. [E] 9 of 60 players are in different position groups in EA and FPL. Tel: EA striker, FPL
+   midfielder. Cunha: EA attacking midfielder, FPL forward (Figure 3). Why it matters: the position decides
+   which stat a player is compared on.
+5. FINDING E. [E] FBref's terms forbid using its data with AI, so the most detailed free source was out;
+   the PL site allows personal use with credit.
+6. Provenance example. [G] Your patch reasoning: EA adds young players with each update, so the total
+   changes between patches. [G] Plus an outside source that confirmed it.
+   [E] Kaggle file 17,873 players = EA's launch count (later copies: 18,058). EA's ratings page says the
+   table reflects the player items "at launch". Gebru et al. (2021): datasets need datasheets - this one had
+   none, so the date had to be reconstructed.
+-->
+
+For my dataset, EA's ratings came from producers, contributors and volunteer reviewers, these stats were intended for a game (Campbell and Maloney). The Kaggle file where we gathered the rating came from a personal uploader. The FPL data is the Premier leagues fantasy which stored player's actual premier league stats, and was saved on GitHub by a volunteer. These were initially gathered by volunteers for video game not academic research, so an [audit.py](supporting_materials/code/audit.py) was made to go through these datasets a create five tables that checks for potential issues. The details on these comparisons can be found in the [audit_report.md](supporting_materials/audit/audit_report.md).
+
+The findings of this audit was valuable. I always thought that behind football matches there is always machines capturing every possible stat that a player has and this record is stored somewhere, turns out that there are quite a few blanks in these records. Taking pace as example, a stat lots of players care about, has very limited record in the premier league website about it.
+
+![EA rates every player on 36 attributes; the data in this project can partly test 10 and fully test none.](figures/fig2_what_data_can_test.png)
+
+Another finding is that there were 9 of the 60 players that are in different positions in two datasets. Although we are comparing player's stats, their position do effect what field they fall in when comparing, so that could be a little unfair for instances where players are categorized to fields they are actually unfamiliar with.
+
+![Nine of the 60 players sit in a different position group in FPL and in EA FC 26.](figures/fig3_position_disagreements.png)
+
+Lastly was the statement the FBref made about forbidding AI or any academic use of their data that required downloading it or scraping it, they mentioned that before learning how to analyze data, maybe students should learn how to collect some. I feel like this is quite innovating, since lots of our work is taking data that others had collected and analyzing them, and there was not much about learning how to actually collect data (such as web-scraping).
+
+Another important part of auditing was making sure of the provenance of the data we collected. We were able to verify that the Kaggle dataset was the initial database of FC 26 instead of later patches by the number of players it had and spot-checking player ratings against launch-time sources. Because if there was a new patch based off of the new season, then there would be changes to existing player's stats and more youth academy players, and both were verified to make sure that the database we used was clean and was the game's launch version. We had to make this out because there was no datasheet for that dataset, corresponding to the idea of Gebru et al., saying that datasets should all come with datasheets.
+
+## What the Datasets Reveal Together
+
+<!--
+Synthesize rather than repeat the preceding sections. How did creating your own data change how you evaluated existing data? How did the audit change your own categories, documentation, or analysis? Explain whether the datasets can be meaningfully compared or joined and what their relationship reveals.
+-->
+
+<!--
+WHAT THE DATASETS REVEAL TOGETHER (~350 words) - your argument does most of its work here
+1. Before vs after. [G] The databases had much less information than you thought. Keep it short (finding B
+   already gave the details) - say how it changed the way you read Kaggle and FPL.
+2. Feedback loop. [G] The audit made you replace clean sheets with real defensive stats.
+3. Computational evidence. [E] Rank correlation within position: shooting/goals 0.49, passing/xA 0.58,
+   defending/tackles+interceptions -0.11. Final: 45 match, 10 above, 5 below (Figure 1).
+   [S] With 20 players per group, call these rough signals, not proof.
+4. Example 1 - Muniz. [E] Lowest SHO of the 20 forwards, highest goals per 90 (0.764, Haaland 0.724),
+   on 943 minutes. The difference is smaller than one goal's worth at his minutes.
+   [E] Players under 1,350 minutes: median gap 30 vs 16; 42% not "match" vs 21%.
+5. Example 2 - Konsa. [E] Tied for the highest DEF rating (84, with Gvardiol) but the lowest tackles +
+   interceptions per 90 (1.78).
+   [G] Defensive skill is harder to collect and analyse than attacking ability - or our stat could be better.
+   [E] Toda et al.: defense is "difficult to be evaluated because of the lack of statistical data".
+   [S] Tackles + interceptions partly rewards defenders whose team has less of the ball.
+6. Your overrides - shows the rule needed your judgment.
+   [G] Robertson: one of the best-known attacking left backs; his job is running up and down to assist,
+   unlike Maatsen, Udogie and Porro, so low tackles fit his role.
+   [G] Murillo and Gvardiol: the test-scores comparison (90 on twenty tests vs 90 on one). Long playing time
+   makes their rates trustworthy; defenders with higher rates may not be better.
+   [E] Among the 12 defenders with 2,000+ minutes, Gvardiol ranks 4th and Murillo 7th.
+   [G] Tonali: you agreed to change him back to below - his passing output really is weak.
+7. Can they be joined? [G] A game rating or a stat can only reflect one side of a player; most players have
+   much more. [S] Possible framing: they join by person, but not by meaning.
+-->
+
+With finally being able to compare the player’s ratings with their real-life performance, some interesting findings came to sight. First is the correlation between each pair of comparison, for shooting rating vs goals, 0.49 correlation, passing vs expected assists, 0.58 correlation, and defending vs tackles + interceptions, -0.11 correlation. This suggests how defensive stats are more difficult to collect and transform into numerical data compared to goals and assists, Konsa is a good example. He tied for the highest defensive rating in the dataset (84), but he has the lowest tackles + interceptions. Toda et al. (2022) also argue that “defense in team sports is generally difficult to be evaluated because of the lack of statistical data.”
+
+![Within each position, where a player's EA rating rank and his 2024-25 stat rank agree. Points in the grey band are "match"; labels marked "rule:" show where I overrode the 33-point rule.](figures/fig1_rating_vs_stat_ranks.png)
+
+Other than that, one of the overrides I made was changing Murillo and Gvardiol’s category from below to match, these two players had quite low stats compared to their ratings, so it makes sense to put them in the lower category. However, they both had over 2000 minutes in the league, which means that they are much more consistent and their larger samples are more reliable evidence than players with only around 1000 minutes but having better performance. Overall, I would say that this comparison dataset shows us that a game rating can only show one side of a player, but there are many more aspects of a player that can only be seen on the actual football pitch.
+
+## Limits, Ethics, and Uncertainty
+
+<!-- Explain what remains absent, ambiguous, uncertain, inaccessible, or unresolved. Discuss ethical issues, consequential classification choices, revisions, failed methods, and any use of AI or other computational tools. State how those tools were checked, accepted, rejected, or revised.
+-->
+
+<!--
+LIMITS, ETHICS, AND UNCERTAINTY (~250 words)
+1. Timing. [E] FC 26 launch ratings were set after the 2024-25 season ended, so this is not a prediction test.
+2. Sample. [E] 20 per position; forwards over-sampled (20 of 30 eligible = 67%, vs 17% of defenders and 14%
+   of midfielders); 12 players under 1,350 minutes.
+3. Classification. [E] FPL positions decide each player's pairing; "above" means the stat rank is higher
+   than the rating rank, not that EA underrated him.
+4. [G] Our defensive stat could be improved.
+5. Ethics. [E] Ratings are made by people and can carry their assumptions - Campbell & Maloney studied race
+   in FIFA 20 ratings (one careful sentence). Terms of use decided which data could be used.
+6. AI USE (required - be exact; the instructor wants your role visible):
+   - AI did: wrote the code and scripts; gathered evidence (transfer evidence, launch-date sources); drafted
+     the Milestone 2 categories and notes; suggested rewordings; drafted method explanations and
+     documentation; organised this point list from your notes and checked the numbers.
+   - You did: 13 identity reviews; 4 source spot checks; the rating-date decision; chose 900 minutes, the
+     pairings, three categories and the 33 cut-off; reviewed all 60 categories; 3 overrides; edited or
+     rejected the suggested rewordings; wrote this essay.
+   - You rejected or corrected: the Milestone 2 categories; the AI's first reasons for Robertson, Murillo
+     and Gvardiol (you explained the real ones).
+   - Be honest about limits: 47 identities were auto-checked, not checked by you; 6 source checks were done
+     by AI.
+7. Unresolved: what does EA's DEF rating actually measure? [ask: if you had more time, what would you add?]
+-->
+
+The most obvious limit is due to the small sample, after given the 900 minute threshold, there we’re significantly smaller amount of attackers than defenders or midfielders. If there was more time to develop this dataset further, there could be different thresholds for different positions to make the picking more fair and representative. This dataset is only a small experiment scale and cannot represent the entire league.
+
+Cooperating with LLMs and AI tools was a substantial part of this project, and not every idea and work that AI brought up came out to be great. The old labels back in milestone two about the comparison was very unclear and messy, I changed that in this final milestone and reviewed all 60 to make sure that they were correctly labeled. I overridden some of the labels that the rule gives them, such as Murillo and Gvardiol. I also checked the 13 name mismatches myself to make sure they were the right players, approved the rating threshold to be 33 (better than 1/3 of the other players), chose the statistic pairs to compare against and wrote the essay myself with letting AI point out my factual mistakes and grammar. However, AI did complete most of the coding work for this assignment, including most the tools and dataset. From this assignment, I understood that it’s equally important to not only use AI, but to understand what AI is doing to intervene when required.
+
+Lastly, this dataset still has certain unresolved questions for researchers or myself in the future. Since the correlation outcome of EA’s defensive ratings and tackles did not line up (-0.11), there could be a separate framework for comparing that statistic. EA released the ratings after the 2024-25 season, so this project did not test if EA predicted anything. And there are stats like pace that still remain mostly unavailable in the real world. If I had more time, I probably would have brought in more stats from different leagues and cups and developed a different framework for each position, including the goal keeping. At the end of the day, this dataset still reveals an angle of how video games put real life statistics into numerical video game data, and how that such numbers are only one side of a player, when every player has much more aspects.
+
+## Conclusion
+
+<!--
+Return to the central question and explain the essay's most important finding. What should readers understand differently about this cultural material after seeing how it became data?
+-->
+
+<!--
+CONCLUSION (~100 words)
+1. Answer the research question with argument A, in one or two sentences.
+2. [G] Never look at a player only through his game stats; much more of a player can only be seen on the pitch.
+3. Link to your group principle: "Understand what a metric actually measures." No new evidence.
+-->
+
+## Reproducibility and Reuse
+
+- **Group repository:** [is310-fall-2026-group-a4](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a4)
+- **Custom dataset:** [dataset.csv](dataset.csv), with field guide in [research_notes.md](research_notes.md)
+- **Notebook and code:** [analysis.ipynb](analysis.ipynb) and [supporting_materials/code/](supporting_materials/code/) (run `python3 supporting_materials/code/validate.py --final` to check everything)
+- **Documentation:** [README.md](README.md), [method_decisions.md](supporting_materials/method_decisions.md), [audit report](supporting_materials/audit/audit_report.md), [player comparisons](player_comparisons.md)
+- **License and reuse conditions:** EA FC 26 ratings belong to EA SPORTS; FPL season data belong to the Premier League (the archive's MIT license covers its code only); the defensive stats come from premierleague.com, which allows personal use with credit. Credit these sources and check their terms before redistributing the raw files. FBref data were not used because its terms forbid use with AI tools. Project code and documentation follow the repository license.
+- **Suggested citation:** Wang, G. (2026). *Beyond the Ratings: EA FC 26 and Premier League Performance* [Dataset and data essay]. IS 310 Culture as Data, University of Illinois Urbana-Champaign. https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a4/tree/main/is310-milestone2-gavin
+
+## Works Cited
+
+Campbell, P. I., & Maloney, M. (2022). 'White digital footballers can't jump': (Re)constructions of race in FIFA 20. *Soccer & Society, 23*(8), 894–908. https://doi.org/10.1080/14660970.2022.2109805
+
+Gebru, T., Morgenstern, J., Vecchione, B., Vaughan, J. W., Wallach, H., Daumé III, H., & Crawford, K. (2021). Datasheets for datasets. *Communications of the ACM, 64*(12), 86–92. https://doi.org/10.1145/3458723
+
+Toda, K., Teranishi, M., Kushiro, K., & Fujii, K. (2022). Evaluation of soccer team defense based on prediction models of ball recovery and being attacked: A pilot study. *PLOS ONE, 17*(1), e0263051. https://doi.org/10.1371/journal.pone.0263051
+
+**Data sources**
+
+Anand, V. (2024). *Fantasy-Premier-League* [Data archive, 2024-25 season, commit 59c7675]. GitHub. https://github.com/vaastav/Fantasy-Premier-League
+
+EA SPORTS. (2025). *EA SPORTS FC 26 player ratings* [Database]. https://www.ea.com/games/ea-sports-fc/ratings
+
+Flynn, A. (2025). *EAFC26 player database* (Version 1) [Data set]. Kaggle. https://www.kaggle.com/datasets/flynn28/eafc26-player-database
+
+Premier League. (2026). *Player statistics, 2024/25 season* [Web pages, accessed December 7, 2026]. https://www.premierleague.com

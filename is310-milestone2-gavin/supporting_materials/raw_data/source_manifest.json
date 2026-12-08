@@ -80,6 +80,16 @@
       "path": "supporting_materials/raw_data/kaggle_search.json",
       "bytes": 11740,
       "sha256": "b3b8c00083254a6b44293647d9297b7694efc9ba04a9efd27fa23bbf77604dab"
+    },
+    {
+      "path": "supporting_materials/raw_data/pl_official_defence_2024-25.csv",
+      "bytes": 2722,
+      "sha256": "dfee58aacff878b3f0dd51210ec2060b21b390a0211a71efe98551e9c7476632"
+    },
+    {
+      "path": "supporting_materials/raw_data/pl_official_defence_2024-25.csv.provenance.json",
+      "bytes": 1557,
+      "sha256": "77882394144c65fec545e1b23846943fdfb5242715c981021d7891e431c09c44"
     }
   ],
   "fpl_commit": "59c767596750f554ba464de94cf4fce8664a6cbe",
@@ -89,8 +99,8 @@
   "ea_population_rows_men": 16228,
   "ea_kaggle_version": 1,
   "ea_version_created_utc": "2025-11-24T17:14:17.667Z",
-  "ea_effective_rating_date": null,
-  "ea_launch_base_verified": false,
+  "ea_effective_rating_date": "2025-09-26 (FC26 launch base; Gavin's decision 2026-12-07, see code/inputs/rating_scope_review.json)",
+  "ea_launch_base_verified": true,
   "ea_metadata_caveat": "The saved dataset description was retrieved in 2026 and describes current version 2; only versions[] dates establish v1 upload information. It does not prove v1 upstream collection time or licensing at its initial release.",
   "sampling": {
     "seed_label": 310,
@@ -99,12 +109,16 @@
     "rule": "ascending SHA256('310:element_type:id')",
     "selection_before_EA_join": true
   },
-  "status": "60 note records reviewed by Gavin Wang, as confirmed by the user; identity and historical source audit remain pending",
+  "status": "Final project (Dec 2026): identities reviewed (13 by Gavin, 47 auto-checked), rating date decided, 60 interpretations reviewed by Gavin; validate.py --final passes",
   "note_review": {
-    "reviewed_by": "Gavin Wang",
-    "review_date": "2026-11-03",
-    "basis": "User explicitly reported reviewing all 60 notes in the chat",
-    "scope": "Interpretation notes; does not establish completion of identity or historical source checks",
-    "initial_note_generation": "AI-assisted; disclosure retained in README"
-  }
+    "milestone2": {
+      "reviewed_by": "Gavin Wang",
+      "review_date": "2026-11-03",
+      "basis": "User explicitly reported reviewing all 60 notes in the chat",
+      "scope": "Interpretation notes; does not establish completion of identity or historical source checks",
+      "initial_note_generation": "AI-assisted; disclosure retained in README"
+    },
+    "final": "Replaced by the Stage 3 interpretation review; see code/inputs/interpretation_review_log.csv"
+  },
+  "defensive_source": "pl_official_defence_2024-25.csv: premierleague.com Stats pages, collected 2026-12-07, 20 defenders"
 }

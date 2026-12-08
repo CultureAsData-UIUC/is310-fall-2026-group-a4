@@ -1,0 +1,44 @@
+{
+  "generated": "2026-12-07",
+  "script": "supporting_materials/code/auto_check_identities.py",
+  "nature": "automated checks; not a human review",
+  "rows": 60,
+  "auto_result": {
+    "pass": 47,
+    "human_reviewed_alias": 13
+  },
+  "flag_counts": {
+    "name": 13,
+    "unique": 1
+  },
+  "nation_unknown_rows": 15,
+  "club_evidence_rows": 10,
+  "calibration_vs_human_reviews": {
+    "human_reviewed": 13,
+    "human_decisions": {
+      "confirmed": 13
+    },
+    "auto_age_nation_position_agree": 13,
+    "limitation": "Gavin confirmed every alias, so this shows the checks do not contradict him; it cannot show they catch errors."
+  },
+  "negative_control": {
+    "method": "each FPL record paired with the EA record of every other sampled player",
+    "wrong_pairs": 3540,
+    "caught_by_name": 3540,
+    "caught_without_names_by_age_nation_or_position": 3523,
+    "caught_by_age": 3110,
+    "caught_by_nation": 3276,
+    "caught_by_position": 1760,
+    "decoy_joao_pedro_70170": {
+      "name": "alias",
+      "unique": "fail",
+      "age": "fail",
+      "nation": "pass",
+      "position": "fail"
+    }
+  },
+  "ea_age_reference_dates_fitting_all_rows": [
+    "2025-11-22",
+    "2025-11-25"
+  ]
+}

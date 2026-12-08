@@ -1,0 +1,4 @@
+role,eligible,sampled,chance_of_selection,median_minutes_eligible,median_minutes_sample,median_goals_p90_eligible,median_goals_p90_sample,median_xa_p90_eligible,median_xa_p90_sample
+DEF,117,20,0.171,2081.0,2674.0,0.029,0.055,0.041,0.066
+MID,148,20,0.135,1979.0,2068.0,0.132,0.191,0.114,0.118
+FWD,30,20,0.667,2154.0,2268.5,0.43,0.465,0.067,0.068
