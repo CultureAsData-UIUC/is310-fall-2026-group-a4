@@ -1,7 +1,7 @@
 # Collective Principles for Working With Sports and Game Data
 
-**Group:** Group 4 
-**Contributors:** Yavuz Abasiyanik, [Names]  
+**Group:** Group 4  
+**Contributors:** Yavuz Abasiyanik, Gavin Wang, Jack Goby, [Names]  
 **Repository:** https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a4/tree/main
 
 ## Purpose and Scope
@@ -93,6 +93,7 @@ Aim for approximately four to six substantive principles. Add or remove the repe
 Summarize who drafted, researched, reviewed, and revised each part of this document. Link to the group's finalized `group-work-log.md`, which should preserve the dated history of the project and clearly identify individual contributions and the group's division of labor.
 
 - **Yavuz Abasiyanik:** chess analysis and Principle 4 (Keep Engine Evaluations and Player Judgments in Separate Fields).
-- **Jack Goby** Principle 2 along with NFL draft scouting analysis. 
+- **Jack Goby** Principle 2 along with NFL draft scouting analysis.
+- **Gavin Wang** Purpose and scope, how we developed these principles, and principle 1.
 
 See the [group work log](group-work-log.md) for the dated history and individual contributions.
