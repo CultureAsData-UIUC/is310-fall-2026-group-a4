@@ -50,17 +50,18 @@ Aim for approximately four to six substantive principles. Add or remove the repe
 
 **Limits or disagreement:** ome gaps are technical, such as a page that moved or a field that wasn't scraped, and they say nothing about the people involved. Researchers usually can't tell why a record is missing, and the explanation may stay unknown. For a study that only describes recorded outcomes, such as who scored the most goals in a season, the gaps matter less. In Jack's project, the sample for late-round players in 2018–22 had only 2 found reports out of 10, so the pattern is suggestive but too small to prove anything about changes over time.
 
-## Principle 3: [Action-Oriented Title]
 
-**Claim:**
+## Principle 3: Verify and Document Data When Combining Multiple Sources
 
-**Why it matters:**
+**Claim:** When combining data from different sources, researchers should make sure that the records refer to the same people and relevant time periods. They should also document how the data was matched and organized.
 
-**Evidence:**
+**Why it matters:** Different datasets are often created for different purposes and may organize information differently. Even when two datasets cover the same sport or players, differences in names, dates, and measurement methods can lead to inaccurate comparisons. These errors can affect the results of a study without the researcher realizing it.
 
-**Recommended practice:**
+**Evidence:** In Kingsley's soccer project, Ballon d'Or rankings from 2021 to 2025 were combined with player market value data to examine the relationship between player recognition and financial valuation. This required matching players across different datasets rather than simply combining the records. A player's market value can also change over time, making the timing of the data important when comparing it with award rankings. This connects to our group's other projects because combining performance statistics, player ratings, scouting reports, or chess evaluations requires researchers to understand how different sources relate to each other.
 
-**Limits or disagreement:**
+**Recommended practice:** Researchers should verify player identities, check the time periods covered by each dataset, and review uncertain matches before combining records. They should keep their original datasets, document their matching process, and preserve the code used to create the combined dataset so that future researchers can understand and reproduce their work.
+
+**Limits or disagreement:** Not every dataset provides unique identifiers or complete historical information, so perfect matching may not always be possible. Researchers should acknowledge these limitations rather than assume that every match is accurate. Combining multiple sources can provide a better understanding of human performance, but it does not automatically make the resulting dataset more reliable.
 
 ## Principle 4: [Action-Oriented Title]
 
