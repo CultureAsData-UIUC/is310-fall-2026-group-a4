@@ -25,3 +25,17 @@ This file documents our group's progress, decisions, contributions, and next ste
   - Developed a plan for creating a custom dataset of 60 soccer match events with additional interpretive categories.
   - Began drafting documentation, an audit plan, and a reflection for the milestone.
 
+
+## Repository record for final review
+
+The dated entries above record the meetings and contributions already entered. This inventory adds links to work visible in the repository. It does not assign presentation roles or infer work completed outside GitHub.
+
+| Contributor | Work visible in the repository |
+|---|---|
+| Gavin Wang | [EA FC 26 dataset, cross-source comparisons, and research notes](is310-milestone2-gavin/). |
+| Jack Goby | [Quarterback scouting data, audit code, notebook, and draft essay](jack-project/). |
+| Kingsley Osei-Tutu | [Ballon d’Or and market-value records, matching code, and documentation](Kingsley/). |
+| Yavuz Abasiyanik | [Chess game dataset and engine script](yavuz-chess/README.md), with a [final analysis draft and reproducibility guide](yavuz-chess/FINAL_README.md) prepared with documented AI assistance. |
+| Andres Bustamante | [Football injury project proposal](checkpoint1.md#andres-bustamante). Ask Andres to add his current deliverable and contribution record. |
+
+Before final submission, add any meeting notes, project decisions, reviews, and division of labor that the team can verify. Confirm who drafted, revised, and approved the collective materials.
