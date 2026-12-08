@@ -93,5 +93,6 @@ Aim for approximately four to six substantive principles. Add or remove the repe
 Summarize who drafted, researched, reviewed, and revised each part of this document. Link to the group's finalized `group-work-log.md`, which should preserve the dated history of the project and clearly identify individual contributions and the group's division of labor.
 
 - **Yavuz Abasiyanik:** chess analysis and Principle 4 (Keep Engine Evaluations and Player Judgments in Separate Fields).
+- **Jack Goby** Principle 2 along with NFL draft scouting analysis. 
 
 See the [group work log](group-work-log.md) for the dated history and individual contributions.
