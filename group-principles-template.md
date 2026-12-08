@@ -38,17 +38,17 @@ Aim for approximately four to six substantive principles. Add or remove the repe
 
 **Limits or disagreement:** This principle may not apply as strongly when the purpose of a study is to describe statistical outcomes rather than evaluate a player's overall ability. For example, if a researcher simply wants to identify who scored the most goals in a season, additional context about playing time or tactical responsibilities is not necessary, and there is no "understanding" the metric required to do so.
 
-## Principle 2: [Action-Oriented Title]
+## Principle 2: Treat What a Dataset Leaves Out as Evidence, Not Just Missing Data
 
-**Claim:** State the principle in one or two sentences.
+**Claim:** When a dataset is missing a record, it should prompt the researcher to ask questions about why there is missing data, not just let it go by the wayside. A gap in data usually effects why the data is made, and it should not be dropped from the set. 
 
-**Why it matters:** Explain the cultural, methodological, technical, or ethical problem this principle addresses.
+**Why it matters:** Datasets about human performance are built by people with their own choices about what to record. If a researcher treats absences as random noise, they may treat the pattern in the data as a pattern in the people. A missing record can show which players were covered and which were ignored, and how the data was made.
 
-**Evidence:** Connect the principle to specific examples from your individual projects and relevant scholarship.
+**Evidence:** In Jack's NFL scouting project, he searched for a pre-draft scouting report for 60 sampled quarterbacks and found 44. The missing reports were not spread evenly: reports existed for all 20 first-round quarterbacks, 16 of 20 in rounds 2–3, and 8 of 20 in rounds 4–7. Coverage followed draft position. The nflverse draft table has no evaluation columns at all, so even when a report existed it left no trace in the open data. Trevor Siemian, a seventh-round pick with no report in the dataset, shows this: nflverse records 40 games, an approximate value of 16 and two seasons as a primary starter, but nothing about how he was described before the draft. This connects to the group's other projects, where some of us looked at subjective descriptions that existing datasets left out, and where a chess engine can mark a mistake without explaining why it happened. boyd and Crawford (2012) argue that big data is not neutral, and Drucker (2011) argues that data are made, not given. Both point to choices behind what appears in a dataset and what doesn't.
 
-**Recommended practice:** Explain what a future researcher should do.
+**Recommended practice:** Keep rows for missing cases instead of deleting them, and record where you looked. Check whether the gaps follow a pattern, for example by round, era or position. Read the existing dataset's documentation for its source and what it records. Write "not found" as "I did not find a record," not "no record exists," and say what your source cannot show.
 
-**Limits or disagreement:** Note situations where the principle may not apply cleanly or where group members reached different conclusions.
+**Limits or disagreement:** ome gaps are technical, such as a page that moved or a field that wasn't scraped, and they say nothing about the people involved. Researchers usually can't tell why a record is missing, and the explanation may stay unknown. For a study that only describes recorded outcomes, such as who scored the most goals in a season, the gaps matter less. In Jack's project, the sample for late-round players in 2018–22 had only 2 found reports out of 10, so the pattern is suggestive but too small to prove anything about changes over time.
 
 ## Principle 3: [Action-Oriented Title]
 
