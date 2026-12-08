@@ -95,5 +95,6 @@ Summarize who drafted, researched, reviewed, and revised each part of this docum
 - **Yavuz Abasiyanik:** chess analysis and Principle 4 (Keep Engine Evaluations and Player Judgments in Separate Fields).
 - **Jack Goby** Principle 2 along with NFL draft scouting analysis.
 - **Gavin Wang** Purpose and scope, how we developed these principles, and principle 1.
+- **Kingsley Osei-Tutu:** Ballon d'Or and soccer player market value analysis, and Principle 3 (evaluating players using multiple statistics and contextual information).
 
 See the [group work log](group-work-log.md) for the dated history and individual contributions.
