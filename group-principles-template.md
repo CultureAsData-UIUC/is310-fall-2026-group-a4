@@ -75,17 +75,17 @@ Aim for approximately four to six substantive principles. Add or remove the repe
 
 **Limits or disagreement:** Yavuz reviewed seven games after seeing the engine results, so his judgments were anchored by the engine. The sample is too small and too dependent on that review order to establish how often independent player judgments would differ from the engine. Separate fields make the difference visible, but they do not by themselves show which description is more useful for a given question.
 
-## Principle 5: [Action-Oriented Title]
+## Principle 5: Consider the context behind the data before comparing players
 
-**Claim:**
+**Claim:** When working with sports data, researchers should consider the context behind a player's statistics before comparing them to other players. Looking at numbers alone does not always show the full picture of a player's performance.
 
-**Why it matters:**
+**Why it matters:** Players can have different roles, amounts of playing time, and opportunities during a game or season. For example, a soccer player who scores fewer goals might still be very important to their team because of their passing, defensive work, or ability to create opportunities for teammates. If researchers only focus on certain statistics, they might overlook other important parts of a player's performance.
 
-**Evidence:**
+**Evidence:** While working with sports data in Python, we learned that comparing players using only a few statistics can lead to incomplete conclusions. Two players might have very different numbers in certain categories, but that does not automatically mean one player is better than the other. Their positions, responsibilities, and playing time can help explain those differences.
 
-**Recommended practice:**
+**Recommended practice:** Researchers should look at multiple statistics when evaluating players instead of focusing on just one or two numbers. They should also consider the player's position, role on the team, and playing time. Using Python to explore different variables and compare patterns can help researchers get a better understanding of what the data actually shows.
 
-**Limits or disagreement:**
+**Limits or disagreement:** This principle may not be as important when the research question focuses on one specific statistic. For example, if someone only wants to find out which player scored the most goals in a season, comparing goal totals is enough. However, if the goal is to evaluate a player's overall performance, looking at only one statistic is not enough.
 
 
 ## Contributions
