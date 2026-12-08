@@ -63,17 +63,17 @@ Aim for approximately four to six substantive principles. Add or remove the repe
 
 **Limits or disagreement:** Not every dataset provides unique identifiers or complete historical information, so perfect matching may not always be possible. Researchers should acknowledge these limitations rather than assume that every match is accurate. Combining multiple sources can provide a better understanding of human performance, but it does not automatically make the resulting dataset more reliable.
 
-## Principle 4: [Action-Oriented Title]
+## Principle 4: Keep Engine Evaluations and Player Judgments in Separate Fields
 
-**Claim:**
+**Claim:** An engine's evaluation of a move and a player's judgment about a game answer different questions. Researchers should record them in separate fields instead of merging them into a single "key moment" or "mistake" column.
 
-**Why it matters:**
+**Why it matters:** An engine score measures how far a move falls from the engine's preferred play. It does not say which moment decided the game for the people playing it, or why a move was made. If a dataset stores only one answer, the other is lost, and agreement between the two can look like a contradiction.
 
-**Evidence:**
+**Evidence:** In Yavuz's chess project, in [one of his Lichess games](https://lichess.org/jNNTQbfX), Stockfish identified his tenth move, Re1, as his costliest mistake, with a 346-centipawn drop in evaluation. Yavuz agreed that the move was costly but picked his opponent's later g6?? as the turning point. Both descriptions are accurate, yet a single field could hold only one of them. Guid and Bratko (2006) used a chess program to evaluate world champions' games and designed a method to assess position difficulty to compensate for differences in playing style, which shows that even engine-based measures depend on context the raw score leaves out. This connects to the group's other projects, where a rating, market value, or draft position also sits beside human descriptions that measure something different.
 
-**Recommended practice:**
+**Recommended practice:** Record the engine's worst move, the evaluation drop, the player's turning point, and the review conditions as separate fields. Document the engine version and search settings next to the engine fields, and note whether the player reviewed the game before or after seeing the engine's results.
 
-**Limits or disagreement:**
+**Limits or disagreement:** Yavuz reviewed seven games after seeing the engine results, so his judgments were anchored by the engine. The sample is too small and too dependent on that review order to establish how often independent player judgments would differ from the engine. Separate fields make the difference visible, but they do not by themselves show which description is more useful for a given question.
 
 ## Principle 5: [Action-Oriented Title]
 
@@ -91,3 +91,7 @@ Aim for approximately four to six substantive principles. Add or remove the repe
 ## Contributions
 
 Summarize who drafted, researched, reviewed, and revised each part of this document. Link to the group's finalized `group-work-log.md`, which should preserve the dated history of the project and clearly identify individual contributions and the group's division of labor.
+
+- **Yavuz Abasiyanik:** chess analysis and Principle 4 (Keep Engine Evaluations and Player Judgments in Separate Fields).
+
+See the [group work log](group-work-log.md) for the dated history and individual contributions.
