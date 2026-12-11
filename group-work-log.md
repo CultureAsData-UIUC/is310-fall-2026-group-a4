@@ -25,6 +25,18 @@ This file documents our group's progress, decisions, contributions, and next ste
   - Developed a plan for creating a custom dataset of 60 soccer match events with additional interpretive categories.
   - Began drafting documentation, an audit plan, and a reflection for the milestone.
 
+## December 11, 2026
+
+### Contributions
+
+- Kingsley Osei-Tutu: Completed the individual Milestone 4 project on Ballon d’Or rankings and estimated market values.
+  - Finalized the custom dataset and conducted an audit of the existing FIFA 21 dataset.
+  - Completed the computational analysis, visualizations, sensitivity analysis, and reproducible Jupyter notebook.
+  - Updated dataset documentation to explain methodology, limitations, and reuse conditions.
+  - Completed the final data essay, *Beyond Performance: How Soccer Players Become Economic Data*, incorporating computational findings, scholarly references, and critical reflection.
+  - Uploaded and merged the final project materials into the group repository.
+  - Updated the group README with direct links to the final essay, dataset, documentation, and notebook.
+  - Added a collective principle distinguishing estimated market value from sporting performance.
 
 ## Repository record for final review
 
