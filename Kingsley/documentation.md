@@ -132,3 +132,120 @@ The following files document the custom dataset creation process:
 - `ballon_dor_analysis_dataset.csv` - the resulting custom analysis dataset.
 
 **Source repository:** https://github.com/salimt/football-datasets
+# Milestone 4: Final Analysis and Dataset Audit
+
+## Computational Analysis
+
+I created a Jupyter notebook named final_analysis.ipynb to conduct and document the computational analysis of my custom dataset and the FIFA 21 dataset.
+
+I used Python, pandas, and matplotlib to examine data quality, calculate descriptive statistics, identify correlations, and create visualizations.
+
+## Custom Dataset Findings
+
+The custom dataset contains 100 player-year records, with 99 successfully matched records and no duplicate player-year observations.
+
+The average estimated market value was approximately 82.68 million euros, while the median was 80 million euros.
+
+The Pearson correlations with estimated market value were:
+
+| Characteristic | Correlation |
+|---|---:|
+| Age | -0.761 |
+| Assists | 0.372 |
+| Goals | 0.311 |
+| Ballon d'Or ranking | -0.238 |
+| Appearances | 0.232 |
+
+Age had the strongest linear relationship with estimated market value among the numerical characteristics examined. Younger players generally had higher estimated market values within this dataset.
+
+Attacking midfielders and left wingers had the highest average estimated market values. However, differences in sample sizes across playing positions limit the conclusions that can be drawn from these comparisons.
+
+## Data Quality and Sensitivity Analysis
+
+Two important data issues were identified:
+
+- Simon Kjaer (2021) remained unmatched in the source data.
+- Toni Kroos (2024) had a recorded market value of zero euros, likely associated with his retirement.
+
+I preserved both records in the original dataset rather than deleting or replacing them.
+
+I conducted a sensitivity analysis using the 98 records with positive market values. Excluding the zero-value record changed the age correlation from -0.761 to -0.757.
+
+This demonstrates that the main finding was not substantially affected by the zero-value observation.
+
+## FIFA 21 Dataset Audit
+
+The FIFA 21 dataset contains 18,944 player records and 106 variables.
+
+The dataset includes player characteristics, overall ratings, potential ratings, international reputation, wages, and in-game market values.
+
+My audit identified:
+
+- Zero duplicate rows.
+- Zero duplicate player IDs.
+- 237 players with zero in-game market value.
+- 18,944 missing values in the defending_marking column.
+- 2,083 goalkeepers without pace ratings.
+
+The missing pace ratings demonstrate that missing information does not always indicate a data collection error. Some missing values reflect how the dataset represents different playing positions.
+
+The Pearson correlations with FIFA 21 in-game market value were:
+
+| Characteristic | Correlation |
+|---|---:|
+| Overall rating | 0.630 |
+| Potential | 0.572 |
+| International reputation | 0.564 |
+| Age | 0.085 |
+
+Overall rating had the strongest linear relationship with in-game market value among the characteristics examined.
+
+## Comparison and Critical Interpretation
+
+The two datasets represent soccer players through different systems of measurement.
+
+My custom dataset uses historical estimated market values and recorded sporting performance, while FIFA 21 represents players through video game ratings and in-game economic values.
+
+Age had a strong negative correlation with estimated market value in my custom dataset but a weak positive correlation with in-game value in FIFA 21.
+
+However, the datasets cover different populations, time periods, and valuation systems. These differences prevent me from treating their results as directly equivalent.
+
+The analysis demonstrates how decisions about data collection, classification, and measurement influence the representation of soccer players.
+
+Neither dataset provides a complete or entirely objective representation of a player's ability or economic worth.
+
+The correlations identify statistical relationships but do not establish causation.
+
+## Reproducing the Analysis
+
+The analysis requires Python, pandas, matplotlib, and Jupyter Notebook.
+
+Place ballon_dor_analysis_dataset.csv and players_21.csv in the same directory as final_analysis.ipynb.
+
+Open the notebook and run all cells in order to reproduce the analysis and generate the visualizations.
+
+## Additional Files Produced
+
+- final_analysis.ipynb - computational analysis notebook.
+- players_21.csv - FIFA 21 source dataset used locally.
+- age_vs_market_value.png - scatter plot of age and estimated market value.
+- market_value_correlations.png - custom dataset correlation visualization.
+- market_value_by_position.png - average estimated market value by position.
+- fifa21_value_correlations.png - FIFA 21 correlation visualization.
+- fifa21_correlations.csv - FIFA 21 correlation results.
+- fifa21_missing_values_audit.csv - missing data audit results.
+- market_value_sensitivity_analysis.csv - sensitivity analysis results.
+
+
+## FIFA 21 Dataset Source and License
+
+- Dataset: FIFA 21 complete player dataset
+- Author: Stefano Leone
+- Platform: Kaggle
+- Source: https://www.kaggle.com/datasets/stefanoleone992/fifa-21-complete-player-dataset
+- Listed license: CC0 (Public Domain)
+- Accessed: December 11, 2026
+- Source file used: players_21.csv
+
+Only the FIFA 21 CSV was selected because the earlier editions fall outside the scope of this audit. The original source file was preserved without modification.
+
