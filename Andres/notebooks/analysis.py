@@ -1,24 +1,26 @@
-# Analysis
+"""
+Analysis script for the soccer positional value essay.
 
-Loads the position summary I built from the Transfermarkt data and makes charts for the essay.
+Loads the position summary built from Transfermarkt data and makes 3 charts.
+Run this from inside the notebooks/ folder so the relative paths work.
+"""
 
 import pandas as pd
 import matplotlib.pyplot as plt
 
+# load the summary we built earlier
 df = pd.read_csv("../data/position_summary.csv")
-df
 
-quick check on shape, dtypes, nulls
-
-print(df.shape)
+# quick inspect
+print("shape:", df.shape)
 print(df.dtypes)
-print(df.isna().sum())
+print("\nnulls:\n", df.isna().sum())
 
-Chart 1: avg market value by position. Dropping Missing since it is not a real position group. Keeping Goalkeeper because the value metric works fine for them.
-
+# drop Missing for charts, it's not a real position group
 plot_df = df[df["position"] != "Missing"].copy()
 plot_df = plot_df.sort_values("avg_market_value_eur", ascending=False)
 
+# chart 1: avg market value by position
 fig, ax = plt.subplots(figsize=(8, 5))
 ax.bar(plot_df["position"], plot_df["avg_market_value_eur"] / 1_000_000, color="#3b7dd8")
 ax.set_ylabel("Average market value (EUR millions)")
@@ -28,8 +30,7 @@ plt.tight_layout()
 plt.savefig("../images/market_value_by_position.png", dpi=150)
 plt.show()
 
-Chart 2: goal contributions per 90. Attack dominates and Goalkeeper is basically zero.
-
+# chart 2: goal contributions per 90
 fig, ax = plt.subplots(figsize=(8, 5))
 ax.bar(plot_df["position"], plot_df["goal_contrib_per_90"], color="#d87a3b")
 ax.set_ylabel("Goals + assists per 90 minutes")
@@ -39,8 +40,7 @@ plt.tight_layout()
 plt.savefig("../images/goals_assists_per90_by_position.png", dpi=150)
 plt.show()
 
-Chart 3: the efficiency flip. Leaving out Goalkeeper because the ratio is around 230 million EUR due to near zero denominator.
-
+# chart 3: efficiency flip. drop Goalkeeper because ratio is near infinity
 eff_df = plot_df[plot_df["position"] != "Goalkeeper"].sort_values("mv_per_gc_per90")
 
 fig, ax = plt.subplots(figsize=(8, 5))
@@ -52,8 +52,7 @@ plt.tight_layout()
 plt.savefig("../images/mv_per_gc_by_position.png", dpi=150)
 plt.show()
 
-Notes:
-Attack has the highest avg market value (1.81M EUR) and the highest G+A/90 (0.49).
-Goalkeeper breaks the efficiency metric (230M EUR per G+A/90) because they barely score.
-Defenders look expensive per goal but that is only because the metric is built around scoring.
-So the answer flips depending on the metric.
+# notes for myself:
+# Attack has the highest avg market value (1.81M) and highest G+A/90 (0.49)
+# Goalkeeper breaks the efficiency metric (230M per G+A/90) because they barely score
+# Defenders look expensive per goal only because the metric is built around scoring
