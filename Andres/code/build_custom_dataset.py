@@ -1,16 +1,3 @@
-"""
-build_custom_dataset.py
-
-Takes the raw Transfermarkt data (players.csv + appearances.csv from the
-Kaggle "Football Data from Transfermarkt" dataset by David Cariboo) and
-builds a small position-level summary table.
-
-Usage:
-    python3 build_custom_dataset.py --raw-dir /path/to/archive --out position_summary.csv
-
-If --raw-dir isn't given it looks in the current folder.
-"""
-
 import argparse
 import os
 import pandas as pd
@@ -18,7 +5,7 @@ import pandas as pd
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--raw-dir", default=".", help="folder with players.csv and appearances.csv")
+    parser.add_argument("--raw-dir", default=".")
     parser.add_argument("--out", default="position_summary.csv")
     args = parser.parse_args()
 
@@ -44,17 +31,14 @@ def main():
     )
     print("appearances shape:", apps.shape)
 
-    # drop players with no position label, we can't bucket them
     players = players[players["position"].notna()].copy()
     players["position"] = players["position"].str.strip()
 
-    # make sure numbers are numbers (some can be NaN)
     players["market_value_in_eur"] = pd.to_numeric(players["market_value_in_eur"], errors="coerce")
     players["highest_market_value_in_eur"] = pd.to_numeric(
         players["highest_market_value_in_eur"], errors="coerce"
     )
 
-    # aggregate per player first - faster than merging all 1.9m appearance rows
     app_agg = (
         apps.groupby("player_id")
         .agg(
@@ -72,7 +56,6 @@ def main():
     for col in ["total_matches", "total_goals", "total_assists", "total_minutes"]:
         merged[col] = merged[col].fillna(0)
 
-    # broad-position summary (Attack / Midfield / Defender / Goalkeeper)
     summary = (
         merged.groupby("position")
         .agg(
@@ -89,12 +72,10 @@ def main():
         .reset_index()
     )
 
-    # derived metrics
     summary["goals_per_90"] = summary["total_goals"] / (summary["total_minutes"] / 90)
     summary["assists_per_90"] = summary["total_assists"] / (summary["total_minutes"] / 90)
     summary["goal_contrib_per_90"] = summary["goals_per_90"] + summary["assists_per_90"]
 
-    # crude "market value per goal contribution per 90" - higher = pay more per output
     summary["mv_per_gc_per90"] = (
         summary["avg_market_value_eur"] / summary["goal_contrib_per_90"]
     ).replace([float("inf"), float("-inf")], pd.NA)
