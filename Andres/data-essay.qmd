@@ -47,12 +47,17 @@ The audit finding that matters most is that the existing data already encodes im
 Putting my custom summary next to the audit gives a clear split.
 
 By market value the ranking is Attack then Midfield then Defender then Goalkeeper. The averages are 1.81 million EUR for Attack, 1.67 million for Midfield, 1.41 million for Defender, and 0.71 million for Goalkeeper. That is about a 2.5x gap between Attack and Goalkeeper, and a smaller but real gap between Attack and Defender of about 1.3x.
+![Average market value by position, from Transfermarkt player data](images/market_value_by_position.png)
+
+
 
 By on field output the gap is way bigger. Goals per 90: Attack 0.31, Midfield 0.12, Defender 0.04, Goalkeeper 0.00. Assists per 90: 0.17, 0.12, 0.06, 0.00. Combined goal contributions per 90: 0.49, 0.23, 0.10, 0.00. Attackers produce about 5x the goal contributions of defenders and way more than goalkeepers.
+![Goal contributions per 90 minutes by position](images/goals_assists_per90_by_position.png)
 
 So if you measure importance as goals plus assists, Attack wins easily. But that is almost circular. You are measuring forwards by a stat forwards are supposed to produce. You would not measure a defender by saves or a goalkeeper by tackles.
 
 Now flip the metric. Market value per goal contribution per 90 gives Attack 3.72 million EUR, Midfield 7.10 million, and Defender 13.56 million. The ranking totally reverses. The market pays less per unit of attacking output for forwards than for defenders, because goals are cheap in Attack heavy groups and rare in Defender heavy groups. This metric is rough and arguably backwards (why value a defender by goals?), but that is the whole point. When you pick a metric, you pick what importance means, and the answer flips.
+![Market value per goal contribution per 90 by position, excluding Goalkeeper](images/mv_per_gc_by_position.png)
 
 Then Goalkeeper breaks it. The market value per goal contribution per 90 for Goalkeeper is about 230 million EUR, which is a meaningless number caused by dividing by almost zero (22 total goals across 11.8 million goalkeeper minutes). This is a real methodological failure in my own work, and it is useful evidence. It shows a metric built for goal scoring positions cannot be applied to non scoring positions without producing nonsense. The failure is not a bug to hide. It shows the limit of the whole goal contribution frame.
 
